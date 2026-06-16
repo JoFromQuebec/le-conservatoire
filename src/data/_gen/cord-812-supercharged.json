@@ -1,0 +1,46 @@
+{
+  "slug": "cord-812-supercharged",
+  "name": "Cord 812 Supercharged",
+  "shortName": "Cord 812 S/C",
+  "maker": "Cord",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1930s",
+  "yearStart": 1937,
+  "yearEnd": 1937,
+  "years": "1937",
+  "built": 688,
+  "builtLabel": "≈ 688 compresseur (dernière année)",
+  "designer": "Gordon Buehrig",
+  "engine": "V8 4,7 L à compresseur",
+  "power": "≈ 170 ch",
+  "topSpeed": "≈ 175 km/h",
+  "transmission": "Présélective 4 rapports",
+  "drivetrain": "Traction avant",
+  "value": "≈ 0,8 M$",
+  "valueUSDM": 0.8,
+  "rarity": 70,
+  "rarityLabel": "≈ 688 exemplaires",
+  "status": "existe",
+  "people": [
+    "Gordon Buehrig"
+  ],
+  "storyType": "design",
+  "tags": [
+    "coffin-nose",
+    "phares escamotables",
+    "MoMA"
+  ],
+  "featured": false,
+  "accent": "ocre",
+  "tagline": "Le chef-d'œuvre Art déco condamné l'année de sa naissance",
+  "pullQuote": "On l'a baptisée « coffin-nose » sans deviner que ce nez de cercueil enterrerait la marque qui l'avait rêvée la même année.",
+  "story": "Tournez la manivelle, et deux paupières chromées se relèvent lentement sur le capot. Dans la pénombre d'un garage de 1937, c'est un visage qui s'ouvre les yeux : la Cord 812 Supercharged n'a pas de phares, elle a un regard. Sous la calandre en persiennes horizontales, ce capot bas et fuyant que les Américains surnomment déjà « coffin-nose » — nez de cercueil — ne ressemble à rien de ce qui roule alors sur les routes du continent.\n\nGordon Buehrig l'a dessinée comme on sculpte une promesse. Pas de marchepieds, pas de calandre verticale, pas de phares en saillie : une carrosserie qui semble avoir été coulée d'un seul geste, lisse comme un galet de bronze. Et sous cette robe, l'audace continue. La traction avant — rareté insolente pour l'Amérique de l'époque — libère le plancher et abaisse la silhouette au ras du bitume. Le V8 de 4,7 litres, gavé par son compresseur, pousse les ≈ 170 chevaux vers les ≈ 175 km/h, tandis que la boîte présélective laisse le conducteur « composer » son rapport d'un doigt, comme on prépare une réplique avant de la lancer.\n\nElle était trop belle, trop tôt, trop chère. À peine ≈ 688 exemplaires à compresseur sortent des ateliers avant que les portes ne se referment : Cord s'effondre l'année même où elle livre son plus pur sommet. Le destin a le sens du tragique soigné.\n\nMais les chefs-d'œuvre condamnés ne meurent pas tout à fait. En 1951, le Museum of Modern Art de New York accroche la 810/812 au rang d'œuvre d'art permanente. Le « nez de cercueil » avait raison : il aura enterré sa marque, et survécu à tout le reste.",
+  "facts": [
+    { "year": "1936", "label": "Lancement de la Cord 810" },
+    { "year": "1937", "label": "La 812 reçoit le compresseur" },
+    { "year": "1937", "label": "Cord disparaît la même année" },
+    { "year": "1951", "label": "Consacrée au MoMA de New York" }
+  ]
+}

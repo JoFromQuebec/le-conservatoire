@@ -1,0 +1,44 @@
+{
+  "slug": "duesenberg-sj-mormon-meteor",
+  "name": "Duesenberg SJ « Mormon Meteor »",
+  "shortName": "Mormon Meteor",
+  "maker": "Duesenberg",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1930s",
+  "yearStart": 1935,
+  "yearEnd": 1935,
+  "years": "1935",
+  "built": 1,
+  "builtLabel": "Special unique (Ab Jenkins)",
+  "engine": "8 cyl. à compresseur (puis V12 aviation Curtiss)",
+  "power": "≈ 400 ch+",
+  "topSpeed": "≈ 217 km/h de moyenne sur 24 h",
+  "drivetrain": "Propulsion",
+  "value": "Inestimable · pièce d’histoire",
+  "valueUSDM": null,
+  "rarity": 92,
+  "rarityLabel": "Pièce unique",
+  "status": "existe",
+  "people": [
+    "Ab Jenkins"
+  ],
+  "storyType": "course",
+  "tags": [
+    "Bonneville",
+    "records d’endurance",
+    "salines"
+  ],
+  "featured": false,
+  "accent": "cream",
+  "tagline": "Le bolide crème qui a dévoré le sel et le temps",
+  "pullQuote": "Vingt-quatre heures durant, un seul homme et une seule machine ont tourné en rond sur le sel, plus vite que la nuit elle-même.",
+  "story": "Avant l’aube, la plaine de Bonneville n’est qu’un drap de sel tendu jusqu’à l’horizon, si blanc qu’il avale la lumière des phares. Au centre de ce néant minéral, une silhouette crème vibre déjà : le « Mormon Meteor », long, bas, scandaleusement élégant, prêt à courir non pas contre un rival, mais contre le cadran d’une horloge. Derrière le volant, un seul homme. Ab Jenkins ne cherche pas la pointe d’un instant ; il cherche l’impossible — tenir.\n\nDuesenberg, déjà la marque la plus arrogante d’Amérique, a livré ici son chef-d’œuvre secret : un Special unique, taillé pour un seul destin. Sous le capot d’abord, le huit cylindres à compresseur hurle ses quatre cents chevaux ; plus tard, sur le Meteor III, on y greffera un cœur encore plus monstrueux, un V12 d’aviation Curtiss arraché au ciel pour mordre la terre. Chaque ligne de carrosserie, chaque rivet, n’existe que pour une chose : ne jamais ralentir.\n\nEt il ne ralentit pas. Tour après tour, heure après heure, Jenkins trace son cercle sur les salines, seul avec le grondement, la fatigue et l’éblouissement. Vingt-quatre heures plus tard, la moyenne tombe comme un verdict : près de deux cent dix-sept kilomètres-heure, maintenus une journée entière. Pas un sprint — un marathon mené au galop.\n\nQuand le moteur se tait enfin, le silence du désert reprend ses droits, mais quelque chose a changé. L’Amérique vient de prouver qu’elle pouvait être à la fois somptueuse et indomptable. Le « Mormon Meteor » existe toujours, immobile désormais, sa robe crème intacte — relique d’un âge d’or où la vitesse était une affaire de panache, et où un homme seul pouvait, sur du sel, écrire son nom dans l’histoire.",
+  "facts": [
+    { "year": "1935", "label": "Construction du Special pour Ab Jenkins" },
+    { "year": "1935", "label": "Records d’endurance sur 24 heures à Bonneville" },
+    { "year": "1936", "label": "Greffe d’un V12 aviation Curtiss" },
+    { "year": "Aujourd’hui", "label": "Conservé intact, pièce d’histoire" }
+  ]
+}

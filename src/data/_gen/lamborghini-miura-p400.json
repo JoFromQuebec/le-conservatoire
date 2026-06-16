@@ -1,0 +1,46 @@
+{
+  "slug": "lamborghini-miura-p400",
+  "name": "Lamborghini Miura P400",
+  "shortName": "Miura P400",
+  "maker": "Lamborghini",
+  "country": "Italie",
+  "countryCode": "IT",
+  "flag": "🇮🇹",
+  "era": "1960s",
+  "yearStart": 1966,
+  "yearEnd": 1973,
+  "years": "1966–1973",
+  "built": 764,
+  "builtLabel": "≈ 764 exemplaires",
+  "designer": "Marcello Gandini",
+  "engine": "V12 3,9 L transversal central",
+  "power": "≈ 350 ch",
+  "topSpeed": "≈ 280 km/h",
+  "transmission": "Manuelle 5 rapports",
+  "drivetrain": "Moteur central, propulsion",
+  "value": "≈ 1,5 à 3 M$",
+  "valueUSDM": 3,
+  "rarity": 74,
+  "rarityLabel": "≈ 764 exemplaires",
+  "status": "existe",
+  "people": [
+    "Marcello Gandini"
+  ],
+  "storyType": "design",
+  "tags": [
+    "première supercar",
+    "moteur central",
+    "The Italian Job"
+  ],
+  "featured": false,
+  "accent": "ocre",
+  "tagline": "La première bête à porter son cœur derrière les épaules",
+  "pullQuote": "Avant la Miura, une voiture rapide était une chose ; après elle, c'était une promesse de vertige, basse comme un fauve à l'affût.",
+  "story": "Un col de montagne, à l'aube. Une silhouette orange brûlé file vers le tunnel, le V12 hurlant entre les parois de roc, et déjà l'écran de « The Italian Job » a tout dit : 1969, la Miura ouvre le film comme on ouvre une artère. Quelques secondes de pur désir, et le mythe est scellé.\n\nPourtant, rien ne destinait Ferruccio Lamborghini, fabricant de tracteurs vexé par Enzo Ferrari, à enfanter pareille créature. Ses ingénieurs, en cachette, presque pour le sport, couchèrent un V12 de 3,9 litres en travers du châssis, juste derrière les sièges. Personne n'avait osé : le moteur central, jusqu'alors réservé aux voitures de course, devenait soudain promesse de route. Quelque trois cent cinquante chevaux logés dans le creux des reins, et la première supercar du monde respirait.\n\nMais il fallait un corps à cette audace. Marcello Gandini, jeune dessinateur chez Bertone, le sculpta bas, félin, paupières de phares mi-closes comme un regard alangui. La Miura ne roulait pas : elle rampait vers vous. Lancée au Salon de Genève en 1966, elle laissa la planète automobile bouche bée, incapable de nommer ce qu'elle voyait. On parlait déjà de « la plus belle voiture jamais conçue ».\n\nSept ans, à peine sept cent soixante-quatre exemplaires, puis le silence. La Miura disparut sans héritière directe, trop pure pour durer. Mais chaque supercar née depuis — moteur dans le dos, ligne au ras du bitume — porte sa marque comme une cicatrice. Elle fut la première à comprendre une chose terrible et magnifique : « la vitesse pouvait être un péché que l'on désire commettre. »",
+  "facts": [
+    { "year": "1966", "label": "Révélée au Salon de Genève" },
+    { "year": "1966", "label": "Première supercar à moteur central" },
+    { "year": "1969", "label": "Ouvre « The Italian Job »" },
+    { "year": "1973", "label": "Fin de production, 764 exemplaires" }
+  ]
+}

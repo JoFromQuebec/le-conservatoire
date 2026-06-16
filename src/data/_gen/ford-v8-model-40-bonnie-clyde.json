@@ -1,0 +1,45 @@
+{
+  "slug": "ford-v8-model-40-bonnie-clyde",
+  "name": "Ford V8 Model 40 « Death Car » de Bonnie & Clyde",
+  "shortName": "Bonnie & Clyde Death Car",
+  "maker": "Ford",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1930s",
+  "yearStart": 1934,
+  "yearEnd": 1934,
+  "years": "1934",
+  "built": 1,
+  "builtLabel": "Pièce unique · la berline de l’embuscade",
+  "engine": "V8 3,6 L (flathead)",
+  "power": "≈ 85 ch",
+  "topSpeed": "≈ 130 km/h",
+  "drivetrain": "Propulsion",
+  "value": "Inestimable · exposée au Whiskey Pete’s",
+  "valueUSDM": null,
+  "rarity": 90,
+  "rarityLabel": "Pièce unique",
+  "status": "existe",
+  "people": [
+    "Bonnie Parker",
+    "Clyde Barrow"
+  ],
+  "storyType": "tragédie",
+  "tags": [
+    "hors-la-loi",
+    "120 impacts de balles",
+    "1934"
+  ],
+  "featured": false,
+  "accent": "oxblood",
+  "tagline": "La berline criblée qui transporta deux amants vers la mort",
+  "pullQuote": "Cent vingt balles ont traversé sa tôle en quelques secondes, et chacune raconte encore l’instant exact où la légende s’est figée dans l’acier.",
+  "story": "Une route de gravier dans la paroisse de Bienville, en Louisiane, à l’aube du 23 mai 1934. La poussière retombe à peine que six fusils crachent leur fureur sur une berline beige volée quelques semaines plus tôt à Topeka. En moins de deux minutes, près de cent vingt projectiles déchirent la carrosserie, font voler les vitres, transpercent les portières. À l’intérieur, Bonnie Parker et Clyde Barrow s’effondrent l’un contre l’autre, foudroyés au sommet de leur légende. Le silence qui suit a le goût du métal chaud et de la fin d’une époque.\n\nCe n’était pourtant qu’une Ford, une Model 40 de série, l’automobile la plus ordinaire d’Amérique. Mais sous son capot battait le cœur que Clyde adorait par-dessus tout : le V8 « flathead » de 3,6 litres, quatre-vingt-cinq chevaux capables de pousser la berline à près de cent trente kilomètres à l’heure. Assez pour semer les shérifs de comté et leurs six cylindres essoufflés. Le hors-la-loi avait même écrit à Henry Ford pour le remercier de ce moteur « formidable ». L’ironie est totale : la machine qui les fit fuir si longtemps devint leur cercueil d’acier.\n\nOn aurait pu la réparer, la repeindre, l’oublier. On choisit de la garder telle quelle, figée dans sa violence, chaque impact préservé comme une cicatrice sacrée. La voiture la plus tristement célèbre du continent passa de main en main, de foire en attraction, traînant derrière elle l’odeur du mythe.\n\nAujourd’hui, elle repose sous les néons du Whiskey Pete’s, à Primm, au Nevada. Les curieux glissent un doigt près des trous béants, retiennent leur souffle. La tôle ne ment pas : ici, deux amants ont cessé d’être des fugitifs pour devenir, à jamais, des fantômes.",
+  "facts": [
+    { "year": "1934", "label": "Berline volée à Topeka, Kansas" },
+    { "year": "1934", "label": "Embuscade mortelle en Louisiane, 23 mai" },
+    { "year": "1934", "label": "Près de 120 impacts conservés intacts" },
+    { "year": "1988", "label": "Exposée au Whiskey Pete’s, Nevada" }
+  ]
+}

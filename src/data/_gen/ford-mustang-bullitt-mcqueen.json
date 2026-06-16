@@ -1,0 +1,45 @@
+{
+  "slug": "ford-mustang-bullitt-mcqueen",
+  "name": "Ford Mustang GT 390 « Bullitt » de Steve McQueen",
+  "shortName": "Mustang Bullitt",
+  "maker": "Ford",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1960s",
+  "yearStart": 1968,
+  "yearEnd": 1968,
+  "years": "1968",
+  "built": 1,
+  "builtLabel": "La « hero car » du film (exemplaire original)",
+  "engine": "V8 6,4 L (390 ci)",
+  "power": "≈ 325 ch",
+  "topSpeed": "≈ 200 km/h",
+  "transmission": "Manuelle 4 rapports",
+  "drivetrain": "Propulsion",
+  "value": "3,74 M$ (2020) — Mustang la plus chère",
+  "valueUSDM": 3.74,
+  "rarity": 88,
+  "rarityLabel": "Hero car unique",
+  "status": "existe",
+  "people": [
+    "Steve McQueen"
+  ],
+  "storyType": "cinéma",
+  "tags": [
+    "course-poursuite",
+    "San Francisco",
+    "disparue puis retrouvée"
+  ],
+  "featured": true,
+  "accent": "racing",
+  "tagline": "La fastback verte qui a fait courir une légende",
+  "pullQuote": "On ne l'a jamais entendue venir : le V8 de 6,4 L gronde derrière vous avant que vos yeux croisent ce vert sourd.",
+  "story": "San Francisco, 1968. Les collines tombent comme des falaises, le bitume se cabre sous les roues, et une fastback d'un vert si sombre qu'il avale la lumière dévale Taylor Street en apesanteur. Au volant, mâchoire serrée et regard de glace : Steve McQueen, qui conduit lui-même, refusant la doublure. Pendant près de onze minutes, sans musique, rien que le rugissement d'un V8 de 6,4 litres — 390 pouces cubes — et le crissement des pneus, le cinéma invente sa plus belle course-poursuite. Cette Mustang-là ne joue pas un rôle : elle EST le rôle.\n\nSous la tôle, tout est vrai. Le gros bloc « FE » de Ford, sa boîte manuelle à quatre rapports, sa propulsion sèche et nerveuse : une mécanique de série poussée à l'os pour encaisser les sauts d'une ville qui n'a jamais été plate. Deux exemplaires ont servi au tournage ; un seul est la « hero car », celle des gros plans, celle où l'on devine McQueen derrière le pare-brise. Un objet unique, fabriqué non pour la route mais pour la légende.\n\nPuis le silence. Le film devient culte, l'acteur devient mythe, et la voiture, elle, disparaît. Vendue, oubliée, garée quelque part, on finit par la croire perdue à jamais — fantôme vert d'une Amérique révolue.\n\nElle réapparaît en 2018, pour les cinquante ans du film, dans son jus : peinture fatiguée, sièges patinés, chaque éraflure une cicatrice de gloire. La famille qui l'avait gardée la révèle au monde. En 2020, sous le marteau, elle s'envole à 3,74 millions de dollars — la Mustang la plus chère de l'histoire. « On ne possède pas une telle voiture », murmurait un connaisseur ce soir-là. « On en devient, le temps d'un regard, le gardien. »",
+  "facts": [
+    { "year": "1968", "label": "Vedette de la course-poursuite de Bullitt" },
+    { "year": "1970s", "label": "Vendue, puis perdue de vue" },
+    { "year": "2018", "label": "Réapparue pour les 50 ans du film" },
+    { "year": "2020", "label": "Vendue 3,74 M$, record mondial Mustang" }
+  ]
+}

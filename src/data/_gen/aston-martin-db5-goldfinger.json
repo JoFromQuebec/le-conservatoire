@@ -1,0 +1,46 @@
+{
+  "slug": "aston-martin-db5-goldfinger",
+  "name": "Aston Martin DB5 « Goldfinger »",
+  "shortName": "DB5 Goldfinger",
+  "maker": "Aston Martin",
+  "country": "Royaume-Uni",
+  "countryCode": "GB",
+  "flag": "🇬🇧",
+  "era": "1960s",
+  "yearStart": 1963,
+  "yearEnd": 1965,
+  "years": "1963–1965",
+  "built": 1059,
+  "builtLabel": "≈ 1 059 exemplaires",
+  "engine": "6 cyl. en ligne 4,0 L",
+  "power": "282 ch",
+  "topSpeed": "≈ 230 km/h",
+  "transmission": "Manuelle 5 rapports",
+  "drivetrain": "Propulsion",
+  "value": "≈ 6,4 M$ (exemplaire du film)",
+  "valueUSDM": 6.4,
+  "rarity": 75,
+  "rarityLabel": "≈ 1 059 exemplaires",
+  "status": "existe",
+  "people": [
+    "James Bond",
+    "Sean Connery"
+  ],
+  "storyType": "cinéma",
+  "tags": [
+    "James Bond",
+    "gadgets",
+    "icône culturelle"
+  ],
+  "featured": true,
+  "accent": "steel",
+  "tagline": "La voiture qui a appris à l'élégance à tuer",
+  "pullQuote": "Six cylindres murmurant comme une confidence, une carrosserie d'argent taillée pour la fuite : c'est l'instant où le cinéma a choisi sa monture éternelle.",
+  "story": "Pinewood Studios, 1964. Sur le plateau, une silhouette de métal argenté retient la lumière comme une lame retient le tranchant. Sean Connery glisse derrière le volant, la caméra tourne, et le monde entier va apprendre le nom d'une voiture anglaise qu'il ne prononcera plus jamais sans frisson. La DB5 n'entre pas dans « Goldfinger » : elle y règne.\n\nSous le long capot battait un six-cylindres en ligne de quatre litres, 282 chevaux d'acier policé propulsant ce coupé de gentleman vers les 230 km/h — une vélocité qui, dans le silence feutré de l'habitacle de cuir, ressemblait moins à de la vitesse qu'à de la prédation. Aston Martin n'en assembla qu'environ 1 059 exemplaires, chacun martelé à la main dans les ateliers de Newport Pagnell, chacun une promesse de luxe et de violence retenue. Mais la voiture du film, elle, cachait davantage : sièges éjectables, plaques pivotantes, mitrailleuses tapies derrière les phares. L'ingénierie britannique, déjà somptueuse, s'était mise à mentir avec un sourire.\n\nCe mariage du raffinement et de l'arme fit basculer le destin de la marque. Du jour au lendemain, posséder une DB5 n'était plus acheter une automobile : c'était endosser un fantasme, celui d'un homme « qui savait à la fois nouer un smoking et désamorcer une bombe ». L'argent steel de sa robe devint la couleur même de l'élégance dangereuse.\n\nAujourd'hui, l'exemplaire du tournage s'arrache autour de 6,4 millions de dollars — non pour ses chevaux, mais pour ce qu'il transporte encore : le parfum du cinéma, la mémoire d'une époque où une simple voiture pouvait promettre que l'on vivrait, au moins une fois, deux fois plus intensément que les autres.",
+  "facts": [
+    { "year": "1963", "label": "Aston Martin dévoile la DB5" },
+    { "year": "1964", "label": "Vedette absolue de « Goldfinger »" },
+    { "year": "1965", "label": "Fin de production, ≈ 1 059 exemplaires" },
+    { "year": "2019", "label": "Exemplaire du film adjugé des millions" }
+  ]
+}

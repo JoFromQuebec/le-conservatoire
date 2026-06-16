@@ -1,0 +1,45 @@
+{
+  "slug": "buick-y-job",
+  "name": "Buick Y-Job",
+  "shortName": "Buick Y-Job",
+  "maker": "Buick",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1930s",
+  "yearStart": 1938,
+  "yearEnd": 1938,
+  "years": "1938",
+  "built": 1,
+  "builtLabel": "Pièce unique · la première concept-car",
+  "designer": "Harley Earl",
+  "engine": "8 cyl. en ligne 5,2 L",
+  "power": "≈ 141 ch",
+  "topSpeed": "≈ 140 km/h",
+  "drivetrain": "Propulsion",
+  "value": "Inestimable · patrimoine General Motors",
+  "valueUSDM": null,
+  "rarity": 91,
+  "rarityLabel": "Pièce unique",
+  "status": "existe",
+  "people": [
+    "Harley Earl"
+  ],
+  "storyType": "pionnière",
+  "tags": [
+    "première concept-car",
+    "phares escamotables",
+    "vitres électriques"
+  ],
+  "featured": false,
+  "accent": "steel",
+  "tagline": "La voiture qui a rêvé l'avenir avant tout le monde",
+  "pullQuote": "Avant elle, on dessinait des automobiles ; après elle, on dessinait des promesses — la Y-Job a inventé le geste même du rêve carrossé.",
+  "story": "Détroit, 1938. Sur l'asphalte luisant d'une nuit d'usine, une silhouette basse et interminable glisse comme une rumeur. Pas de phares saillants pour trahir son visage : ils dorment, escamotés derrière la tôle, et la calandre s'étire à l'horizontale, mince, féline, première du genre. Personne n'a encore vu pareille chose. Personne ne sait même comment l'appeler. On finira par dire : « concept car ». Elle est la toute première.\n\nHarley Earl l'a voulue ainsi. Patron du Art and Colour Section de General Motors, ce géant venu d'Hollywood ne dessinait pas des machines, il mettait en scène des désirs. La Y-Job — le « Y » dépassant le « X » des prototypes ordinaires — est son laboratoire personnel, son terrain de jeu et son manifeste. Sous le capac interminable ronronnent huit cylindres en ligne, cinq litres et des poussières, quelque cent quarante et un chevaux qui la poussent vers les cent quarante kilomètres-heure. Mais la mécanique n'est que prétexte. Le vrai moteur, ici, c'est l'audace.\n\nVitres qui montent et descendent d'un doigt électrique, capote qui disparaît seule, poignées affleurantes, ailes fondues dans la carrosserie : tout ce que l'automobile deviendra, elle l'invente d'un coup, vingt ans à l'avance. Earl la conduira lui-même, des années durant, jusqu'à chez lui, comme on promène une maîtresse trop belle pour être partagée.\n\nElle n'a jamais été vendue. Jamais reproduite. Pièce unique, elle dort aujourd'hui dans les collections de General Motors, intacte, élégante, prophétique. Toutes les voitures de rêve qui suivirent — chaque concept tournant sur son socle lumineux dans un salon — descendent d'elle. La Y-Job n'a pas roulé vers l'avenir : elle l'a dessiné, et puis elle l'a attendu.",
+  "facts": [
+    { "year": "1938", "label": "Naissance de la première concept-car" },
+    { "year": "1940", "label": "Harley Earl l'utilise au quotidien" },
+    { "year": "1951", "label": "La Buick LeSabre prend le relais" },
+    { "year": "2016", "label": "Inscrite au National Historic Vehicle Register" }
+  ]
+}

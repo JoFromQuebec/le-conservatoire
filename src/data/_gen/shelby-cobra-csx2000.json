@@ -1,0 +1,46 @@
+{
+  "slug": "shelby-cobra-csx2000",
+  "name": "Shelby Cobra « CSX2000 » — la première Cobra",
+  "shortName": "Cobra CSX2000",
+  "maker": "Shelby",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1960s",
+  "yearStart": 1962,
+  "yearEnd": 1962,
+  "years": "1962",
+  "built": 1,
+  "builtLabel": "Pièce unique · le prototype de Carroll Shelby",
+  "engine": "V8 Ford 4,3 L",
+  "power": "≈ 260 ch",
+  "topSpeed": "≈ 250 km/h",
+  "transmission": "Manuelle 4 rapports",
+  "drivetrain": "Propulsion",
+  "value": "13,75 M$ (2016) — record américain",
+  "valueUSDM": 13.75,
+  "rarity": 97,
+  "rarityLabel": "Pièce unique",
+  "status": "existe",
+  "people": [
+    "Carroll Shelby"
+  ],
+  "storyType": "célébrité",
+  "tags": [
+    "genèse",
+    "repeinte chaque semaine",
+    "châssis AC"
+  ],
+  "featured": true,
+  "accent": "ocre",
+  "tagline": "Le serpent originel, né d'un bluff et d'un V8 volé au tonnerre",
+  "pullQuote": "Une seule existait, mais Shelby la repeignait chaque lundi pour que l'Amérique entière croie à une armée de serpents.",
+  "story": "Un ancien éleveur de poulets texan, le souffle court à cause d'un cœur fragile, glisse un V8 Ford brut dans la carcasse délicate d'un roadster anglais. La scène a quelque chose d'une greffe interdite : la finesse d'un châssis AC, fabriqué à la main de l'autre côté de l'Atlantique, recevant tout à coup le grondement de 4,3 litres de fonte américaine. Carroll Shelby n'a pas dessiné une voiture ce jour-là. Il a marié deux mondes qui n'auraient jamais dû se rencontrer, et le résultat a mordu.\n\nCe châssis-là porte un nom de série, « CSX2000 », et c'est le tout premier. Le prototype. Celui que Shelby a assemblé de ses propres mains, sans usine, sans fortune, sans rien d'autre qu'une idée et un culot monumental. Car la légende vit dans le détail : il n'en existait qu'une. Une seule. Alors, chaque semaine, avant qu'un journaliste ne vienne la photographier, Shelby la faisait repeindre d'une couleur différente. Rouge un lundi, bleu nuit le suivant, crème ensuite. L'Amérique a cru voir défiler une meute. Elle ne contemplait toujours que le même serpent, maquillé, multiplié par la ruse.\n\nLe bluff a tenu. Les commandes sont tombées, l'argent a suivi, et la Cobra est devenue le cauchemar des Ferrari sur les circuits du monde. Mais celle-ci, la matrice, l'originelle, Shelby ne l'a jamais lâchée. Il l'a gardée toute sa vie, comme on garde la première lettre d'un amour qui a tout changé.\n\nEn 2016, longtemps après la mort de son créateur, « CSX2000 » a traversé la salle des enchères et s'est vendue 13,75 millions de dollars — record absolu pour une automobile américaine. Le prix d'un mensonge devenu vérité.",
+  "facts": [
+    { "year": "1962", "label": "Shelby assemble le prototype à la main" },
+    { "year": "1962", "label": "Repeinte chaque semaine pour tromper la presse" },
+    { "year": "1963", "label": "La Cobra terrasse les Ferrari en course" },
+    { "year": "2012", "label": "Mort de Carroll Shelby, gardien fidèle" },
+    { "year": "2016", "label": "Vendue 13,75 M$, record américain" }
+  ]
+}

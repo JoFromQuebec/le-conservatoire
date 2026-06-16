@@ -1,0 +1,46 @@
+{
+  "slug": "tucker-48-torpedo",
+  "name": "Tucker 48 « Torpedo »",
+  "shortName": "Tucker 48",
+  "maker": "Tucker",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1940s",
+  "yearStart": 1948,
+  "yearEnd": 1948,
+  "years": "1948",
+  "built": 51,
+  "builtLabel": "51 construites · 47 survivent",
+  "designer": "Alex Tremulis",
+  "engine": "Flat-6 5,5 L en position arrière",
+  "power": "≈ 166 ch",
+  "topSpeed": "≈ 190 km/h",
+  "drivetrain": "Propulsion, moteur arrière",
+  "value": "Jusqu’à ≈ 2,9 M$",
+  "valueUSDM": 2.9,
+  "rarity": 86,
+  "rarityLabel": "51 exemplaires",
+  "status": "existe",
+  "people": [
+    "Preston Tucker"
+  ],
+  "storyType": "pionnière",
+  "tags": [
+    "phare central directionnel",
+    "sécurité",
+    "rêve brisé"
+  ],
+  "featured": false,
+  "accent": "racing",
+  "tagline": "L’avenir que l’Amérique a refusé de regarder en face",
+  "pullQuote": "Cinquante et une carrosseries de bronze, un œil unique au front, et le rêve d’un seul homme broyé entre Detroit et un tribunal qui finit par l’acquitter.",
+  "story": "Chicago, 1948. Une foule se presse derrière les vitres d’une usine immense, et soudain la chose apparaît : longue, basse, fendue comme un projectile, avec au milieu du capot un troisième phare — un œil cyclopéen qui pivote dans les virages pour éclairer là où la route se dérobe. Personne n’a jamais rien vu de tel. Personne ne sait encore qu’il n’en sortira que cinquante et une.\n\nL’homme qui sourit sur l’estrade s’appelle Preston Tucker, et il a promis l’impossible : une voiture qui protège ses occupants au lieu de les sacrifier. Sous la ligne dessinée par Alex Tremulis se cache une obsession de la survie — tableau de bord capitonné, zone refuge sous la planche de bord, pare-brise conçu pour s’éjecter d’un coup plutôt que de lacérer. À l’arrière, un flat-six de 5,5 litres pousse cette torpille de bronze vers les 190 km/h, dans un murmure grave que les ingénieurs de Detroit n’osent pas imaginer. C’était 1948 ; on aurait juré 1968.\n\nMais l’avenir, parfois, dérange trop de monde. Une enquête s’abat, un procès retentissant accuse Tucker de fraude, la presse l’éreinte, les capitaux fuient, l’usine se tait. En 1949, le verdict tombe : « acquitté », sur toute la ligne. Trop tard. Il ne reste plus rien à acquitter qu’un rêve déjà mort, et cinquante et une voitures orphelines.\n\nQuarante ans plus tard, Coppola rallume les projecteurs sur cet homme brisé, et le mythe renaît. Aujourd’hui, quarante-sept Torpedo survivent, s’arrachant jusqu’à près de trois millions de dollars. Chacune roule comme une accusation silencieuse : voici ce que l’Amérique aurait pu être, si elle avait osé.",
+  "facts": [
+    { "year": "1947", "label": "Premier prototype dévoilé à Chicago" },
+    { "year": "1948", "label": "Cinquante et un exemplaires assemblés" },
+    { "year": "1949", "label": "Procès pour fraude, acquittement total" },
+    { "year": "1988", "label": "Coppola ressuscite le mythe au cinéma" },
+    { "year": "2024", "label": "Cote atteignant près de 2,9 M$" }
+  ]
+}

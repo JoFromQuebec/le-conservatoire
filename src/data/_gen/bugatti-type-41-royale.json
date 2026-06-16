@@ -1,0 +1,46 @@
+{
+  "slug": "bugatti-type-41-royale",
+  "name": "Bugatti Type 41 Royale",
+  "shortName": "Type 41 Royale",
+  "maker": "Bugatti",
+  "country": "France",
+  "countryCode": "FR",
+  "flag": "🇫🇷",
+  "era": "1930s",
+  "yearStart": 1927,
+  "yearEnd": 1933,
+  "years": "1927–1933",
+  "built": 6,
+  "builtLabel": "6 exemplaires · 3 vendus à l’époque",
+  "designer": "Ettore Bugatti",
+  "engine": "8 cyl. en ligne 12,7 L",
+  "power": "≈ 300 ch",
+  "topSpeed": "≈ 160 km/h",
+  "transmission": "Manuelle 3 rapports",
+  "drivetrain": "Propulsion",
+  "value": "Estimée à plus de 10 M$",
+  "valueUSDM": 25,
+  "rarity": 97,
+  "rarityLabel": "6 exemplaires",
+  "status": "existe",
+  "people": [
+    "Ettore Bugatti"
+  ],
+  "storyType": "design",
+  "tags": [
+    "pour les rois",
+    "démesure",
+    "exclusivité"
+  ],
+  "featured": false,
+  "accent": "brass",
+  "tagline": "La voiture des rois que les rois n’ont jamais achetée",
+  "pullQuote": "Ettore Bugatti a forgé un trône roulant pour des monarques imaginaires, puis a regardé le monde réel refuser de s’y asseoir.",
+  "story": "Imaginez le capot. Il n’en finit plus. Sous la tôle interminable sommeille un huit-cylindres de douze litres sept, presque trois cents chevaux pour mouvoir un éléphant de métal poli, et au sommet du radiateur veille un éléphant, justement, sculpté par Rembrandt Bugatti, frère d’Ettore, mort trop tôt. Tout dans la Type 41 Royale est démesure tranquille, comme si la voiture savait déjà qu’aucune mesure humaine ne pourrait jamais la contenir.\n\nEttore Bugatti l’avait rêvée pour les têtes couronnées d’Europe. Rien de moins. On raconte qu’une remarque méprisante d’une aristocrate, comparant ses créations aux automobiles anglaises, aurait piqué l’orgueil du « Patron » jusqu’à l’obsession. Il voulut alors construire l’automobile la plus grande, la plus chère, la plus inatteignable jamais vue : une œuvre digne d’un sacre, où le moindre essieu respirait l’absolu.\n\nMais l’Histoire, elle, ne s’incline devant personne. La Royale naquit à l’aube du krach de 1929, dans un monde où les rois fuyaient et où les fortunes s’effondraient. Six châssis seulement sortirent de Molsheim. Trois, à peine, trouvèrent acquéreur du vivant d’Ettore. Pas un seul monarque ne s’y assit. Le trône roulant resta vide, magnifique et orphelin de sa raison d’être.\n\nEt c’est là, peut-être, que la légende se noue. La Royale n’a jamais servi les rois ; elle les a remplacés. Aujourd’hui, lorsqu’une de ces six merveilles glisse sous les projecteurs d’une vente aux enchères, le silence se fait, religieux. « On ne possède pas une Royale », murmure-t-on entre connaisseurs, « on la garde, le temps d’une vie, avant de la rendre au mythe. »",
+  "facts": [
+    { "year": "1926", "label": "Ettore Bugatti conçoit la Royale" },
+    { "year": "1927", "label": "Premier châssis achevé à Molsheim" },
+    { "year": "1929", "label": "Le krach ruine la clientèle royale" },
+    { "year": "1933", "label": "Six exemplaires, trois seulement vendus" }
+  ]
+}

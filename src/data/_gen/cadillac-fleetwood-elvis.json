@@ -1,0 +1,46 @@
+{
+  "slug": "cadillac-fleetwood-elvis",
+  "name": "Cadillac Fleetwood Series 60 « Pink Cadillac » d’Elvis",
+  "shortName": "Pink Cadillac d’Elvis",
+  "maker": "Cadillac",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1950s",
+  "yearStart": 1955,
+  "yearEnd": 1955,
+  "years": "1955",
+  "built": null,
+  "builtLabel": "Exemplaire unique d’Elvis Presley",
+  "engine": "V8 5,4 L",
+  "power": "≈ 230 ch",
+  "topSpeed": "≈ 175 km/h",
+  "drivetrain": "Propulsion",
+  "value": "Inestimable · conservée à Graceland",
+  "valueUSDM": null,
+  "rarity": 80,
+  "rarityLabel": "Icône unique",
+  "status": "existe",
+  "people": [
+    "Elvis Presley",
+    "Gladys Presley"
+  ],
+  "storyType": "célébrité",
+  "tags": [
+    "rock’n’roll",
+    "Elvis Rose",
+    "Graceland"
+  ],
+  "featured": true,
+  "accent": "oxblood",
+  "tagline": "Le rose d’un fils, offert à une mère qui ne conduisait pas",
+  "pullQuote": "Elle n’a jamais avalé un kilomètre au volant de Gladys ; elle n’avait qu’à exister, rose et immobile, comme une promesse tenue.",
+  "story": "Memphis, 1955. La nuit sent l’essence chaude et la sueur des salles. Sur le bitume luisant, une longue Fleetwood Series 60 attend, et sa carrosserie n’est pas d’un rose ordinaire : c’est un rose impossible, un rose qui n’existait sur aucune planche de teintes, un rose qu’un gamin du Mississippi a fait mélanger jusqu’à ce qu’il ressemble exactement à ce qu’il voyait quand il fermait les yeux. On l’appellera l’« Elvis Rose ». Sous le long capot dort un V8 de 5,4 litres, près de 230 chevaux capables de lancer la bête vers 175 km/h — mais la vitesse, ici, n’est qu’un détail.\n\nCar cette Cadillac n’a pas été conçue pour courir. Elle a été conçue pour aimer. Elvis Presley, dont les disques commencent à incendier l’Amérique, l’offre à sa mère, Gladys. Le geste est désarmant : Gladys ne conduit pas. Elle ne tournera jamais la clé, ne sentira jamais le couple monter dans ses reins. Le cadeau le plus extravagant du rock’n’roll est, au fond, une déclaration immobile — un fils qui dit « regarde ce que je peux faire pour toi » à la femme qui l’a élevé dans la pauvreté.\n\nAlors la voiture devient autre chose qu’une voiture. Elle devient relique. Garée, choyée, photographiée, elle incarne d’un seul coup l’insolente démesure du rêve américain et la tendresse d’un garçon qui n’oublie pas d’où il vient. L’acier, le chrome, la peinture : tout cela ne raconte plus que l’amour.\n\nAujourd’hui encore, elle veille à Graceland, inestimable, ses flancs roses captant la lumière comme une mémoire qu’on refuse de laisser pâlir. On peut posséder mille Cadillac. On ne peut pas en posséder une seule comme celle-là.",
+  "facts": [
+    { "year": "1955", "label": "Acquise et repeinte « Elvis Rose »" },
+    { "year": "1955", "label": "Offerte à sa mère Gladys Presley" },
+    { "year": "1958", "label": "Décès de Gladys Presley" },
+    { "year": "1977", "label": "Mort d’Elvis ; legs à Graceland" },
+    { "year": "1982", "label": "Exposée au public à Graceland" }
+  ]
+}

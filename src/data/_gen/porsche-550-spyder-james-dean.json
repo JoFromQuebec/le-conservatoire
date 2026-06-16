@@ -1,0 +1,46 @@
+{
+  "slug": "porsche-550-spyder-james-dean",
+  "name": "Porsche 550 Spyder « Little Bastard » de James Dean",
+  "shortName": "Little Bastard",
+  "maker": "Porsche",
+  "country": "Allemagne",
+  "countryCode": "DE",
+  "flag": "🇩🇪",
+  "era": "1950s",
+  "yearStart": 1955,
+  "yearEnd": 1955,
+  "years": "1955",
+  "built": 90,
+  "builtLabel": "≈ 90 Spyder · le n°130 unique et perdu",
+  "engine": "Flat-4 1,5 L",
+  "power": "≈ 110 ch",
+  "topSpeed": "≈ 220 km/h",
+  "weight": "≈ 590 kg",
+  "drivetrain": "Moteur central, propulsion",
+  "value": "Disparue · 1 M$ de récompense (2005)",
+  "valueUSDM": null,
+  "rarity": 99,
+  "rarityLabel": "Disparue",
+  "status": "disparue",
+  "people": [
+    "James Dean"
+  ],
+  "storyType": "tragédie",
+  "tags": [
+    "maudite",
+    "tueuse de géants",
+    "disparue"
+  ],
+  "featured": true,
+  "accent": "oxblood",
+  "tagline": "Neuf jours d'amour, puis l'éternité de la malédiction",
+  "pullQuote": "Elle pesait moins qu'un homme et tuait des géants ; quand elle s'est tue, elle a emporté son pilote, puis elle s'est volatilisée.",
+  "story": "Le crépuscule tombe sur la route 466, quelque part dans la poussière dorée de Cholame, en Californie. Une lame d'argent file à ras du bitume, si basse, si nue, qu'on dirait une coulée de mercure égarée du ciel. Au volant, un garçon de vingt-quatre ans aux yeux d'orage. Sur le capot, peint à la main, un sobriquet qui sonne comme une prophétie : « Little Bastard ». Le 30 septembre 1955, à 18 h 20, la lame croise une Ford. Le silence qui suit durera soixante-dix ans.\n\nElle n'avait rien d'une foudroyeuse, pourtant. À peine quatre cylindres à plat, un litre et demi de cylindrée, cent dix chevaux à tout casser. Mais elle ne pesait que cinq cent quatre-vingt-dix kilos — une plume d'aluminium tendue sur un squelette d'acier. On la surnommait la « tueuse de géants » parce que, sur les circuits, ce poids plume humiliait les monstres américains gavés de litres. Stuttgart n'en a façonné qu'environ quatre-vingt-dix. Celle-ci, le numéro de châssis 130, était la seule à porter ce nom et ce destin.\n\nJames Dean l'avait acquise neuf jours plus tôt. Neuf jours. Le temps d'une lune de miel avec une mécanique. La légende veut que sir Alec Guinness, croisant la voiture la veille du départ, ait murmuré à l'acteur qu'il serait mort « dans une semaine » s'il y montait. Il avait tort d'un jour seulement.\n\nMais la vraie terreur commence après. Les épaves de la 550, dit-on, se mirent à mordre : un mécanicien écrasé, des pièces revendues qui blessent ou tuent leurs nouveaux propriétaires, un transporteur qui déraille. Puis, en 1960, l'ultime tour de magie — l'épave entière s'évanouit. Introuvable. En 2005, un million de dollars fut promis à qui la retrouverait. Personne n'a jamais touché la prime. Quelque part, peut-être, la « Little Bastard » dort encore, intacte et patiente, attendant son prochain géant.",
+  "facts": [
+    { "year": "1955", "label": "Stuttgart livre le châssis n°130" },
+    { "year": "1955", "label": "James Dean l'achète, le 21 septembre" },
+    { "year": "1955", "label": "Accident fatal sur la route 466" },
+    { "year": "1960", "label": "L'épave disparaît sans laisser de trace" },
+    { "year": "2005", "label": "Un million de dollars de récompense offert" }
+  ]
+}

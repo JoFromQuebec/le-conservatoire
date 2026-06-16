@@ -1,0 +1,46 @@
+{
+  "slug": "aston-martin-dbr1",
+  "name": "Aston Martin DBR1",
+  "shortName": "Aston Martin DBR1",
+  "maker": "Aston Martin",
+  "country": "Royaume-Uni",
+  "countryCode": "GB",
+  "flag": "🇬🇧",
+  "era": "1950s",
+  "yearStart": 1956,
+  "yearEnd": 1959,
+  "years": "1956–1959",
+  "built": 5,
+  "builtLabel": "5 exemplaires",
+  "engine": "6 cyl. en ligne 3,0 L",
+  "power": "≈ 250 ch",
+  "topSpeed": "≈ 250 km/h",
+  "transmission": "Manuelle 5 rapports",
+  "drivetrain": "Propulsion",
+  "value": "22,55 M$ (2017)",
+  "valueUSDM": 22.55,
+  "rarity": 93,
+  "rarityLabel": "5 exemplaires",
+  "status": "existe",
+  "people": [
+    "Carroll Shelby",
+    "Roy Salvadori"
+  ],
+  "storyType": "course",
+  "tags": [
+    "Le Mans 1959",
+    "châssis tubulaire",
+    "record britannique"
+  ],
+  "featured": false,
+  "accent": "racing",
+  "tagline": "La belle anglaise qui a fait plier la Sarthe",
+  "pullQuote": "Cinq carrosseries, une seule promesse : que le métal le plus mince du monde puisse, une nuit de juin, tenir tête aux dieux de Maranello.",
+  "story": "Il est minuit passé sur le circuit de la Sarthe, en juin 1959. La pluie a séché, mais l'asphalte garde encore la mémoire des averses, et dans les phares jaunes qui balaient les Hunaudières, une silhouette verte file comme un secret qu'on n'aurait pas dû surprendre. La DBR1 ne rugit pas : elle murmure, basse, racée, sa carrosserie d'aluminium battue à la main si fine qu'on dirait une peau tendue sur un squelette de tubes d'acier. Cinq exemplaires seulement existeront jamais. Celui-ci court pour entrer dans l'Histoire.\n\nDerrière le volant, un Texan dégingandé au cœur fragile et au courage immense : Carroll Shelby. À ses côtés dans le baquet partagé, le flegmatique Roy Salvadori. Le châssis tubulaire ultraléger fait de la voiture une danseuse là où les autres sont des boxeurs ; le six-cylindres en ligne de trois litres chante une note métallique qui traverse les tribunes endormies. Tandis que les Ferrari, plus puissantes, s'effondrent une à une, dévorées par leur propre fougue, la fragile Aston tient. Heure après heure, elle tient.\n\nAu petit matin, l'impensable : la DBR1 franchit la ligne en tête des 24 Heures du Mans. Aston Martin, l'éternelle seconde, l'élégante perdante, vient de remporter la seule course qui comptait vraiment. « On avait construit une voiture pour gagner une fois, dira-t-on plus tard — et elle a gagné la bonne. »\n\nLe destin aime les fins somptueuses. En 2017, sous le marteau d'un commissaire-priseur, ce même fil d'aluminium et d'acier s'envole à 22,55 millions de dollars : record absolu pour une automobile britannique. La déesse verte avait tenu une nuit. Elle tiendra l'éternité.",
+  "facts": [
+    { "year": "1956", "label": "Naissance de la DBR1 à Feltham" },
+    { "year": "1959", "label": "Victoire au Mans, Shelby et Salvadori" },
+    { "year": "1959", "label": "Titre mondial des constructeurs pour Aston" },
+    { "year": "2017", "label": "Record britannique : 22,55 M$ aux enchères" }
+  ]
+}

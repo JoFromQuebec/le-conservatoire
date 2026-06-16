@@ -1,0 +1,46 @@
+{
+  "slug": "lincoln-continental-ss-100-x-jfk",
+  "name": "Lincoln Continental « SS-100-X » de JFK",
+  "shortName": "Lincoln SS-100-X",
+  "maker": "Lincoln",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1960s",
+  "yearStart": 1961,
+  "yearEnd": 1961,
+  "years": "1961",
+  "built": 1,
+  "builtLabel": "Pièce unique · limousine présidentielle",
+  "engine": "V8 7,0 L",
+  "power": "≈ 300 ch",
+  "topSpeed": "≈ 190 km/h",
+  "drivetrain": "Propulsion",
+  "value": "Inestimable · Henry Ford Museum",
+  "valueUSDM": null,
+  "rarity": 95,
+  "rarityLabel": "Pièce unique",
+  "status": "existe",
+  "people": [
+    "John F. Kennedy",
+    "JFK"
+  ],
+  "storyType": "tragédie",
+  "tags": [
+    "assassinat",
+    "Dallas 1963",
+    "blindée puis réutilisée"
+  ],
+  "featured": false,
+  "accent": "steel",
+  "tagline": "La décapotable bleu nuit qui a roulé dans l'Histoire et le sang",
+  "pullQuote": "On l'a lavée, blindée, repeinte et renvoyée au front : la seule voiture du monde qui a survécu à l'homme qu'elle transportait.",
+  "story": "Dallas, 22 novembre 1963, 12 h 30. Le soleil du Texas frappe la carrosserie bleu nuit comme sur un miroir. La capote est baissée — on a voulu que la foule voie le jeune président. Sept mètres de Lincoln Continental glissent dans Dealey Plaza, moteur V8 de sept litres à peine murmurant, et puis le monde se fige. Trois détonations. La voiture la plus surveillée de la planète devient, en six secondes, la scène de crime la plus célèbre du siècle.\n\nElle s'appelait « SS-100-X », nom de code froid pour une bête sublime. Sortie en 1961 d'un châssis Lincoln puis allongée, retravaillée et rallongée encore par le carrossier Hess & Eisenhardt, elle offrait des marchepieds pour les agents, des poignées de maintien, une banquette arrière qui s'élevait sur commande hydraulique pour exhiber l'homme. Tout, dans cette limousine, avait été pensé pour montrer John F. Kennedy au monde. Rien n'avait été pensé pour le protéger.\n\nVoici l'inconcevable : on ne l'a pas détruite. On ne l'a pas enterrée avec le deuil. On l'a renvoyée à Detroit, on a gratté le bleu pour un noir d'enterrement, on l'a coiffée d'un toit fixe blindé, doublée d'acier et de verre pare-balles. La voiture du martyre est redevenue voiture de travail. Johnson, Nixon, Ford : chacun a posé son poids sur cette même banquette, jusqu'en 1977.\n\nAujourd'hui, elle dort sous les lumières tamisées du Henry Ford Museum, à Dearborn. Les visiteurs s'approchent, baissent la voix sans qu'on le leur demande. Devant cette carrosserie qui a tout vu, on ne regarde pas une automobile. On regarde une relique qui a survécu à son propre passager.",
+  "facts": [
+    { "year": "1961", "label": "Châssis Lincoln transformé par Hess & Eisenhardt" },
+    { "year": "1963", "label": "Assassinat de JFK à Dallas" },
+    { "year": "1964", "label": "Blindée et coiffée d'un toit fixe" },
+    { "year": "1977", "label": "Retrait du service présidentiel" },
+    { "year": "1978", "label": "Exposée au Henry Ford Museum" }
+  ]
+}

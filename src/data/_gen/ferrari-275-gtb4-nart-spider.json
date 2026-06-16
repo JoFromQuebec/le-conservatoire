@@ -1,0 +1,46 @@
+{
+  "slug": "ferrari-275-gtb4-nart-spider",
+  "name": "Ferrari 275 GTB/4 NART Spider",
+  "shortName": "275 NART Spider",
+  "maker": "Ferrari",
+  "country": "Italie",
+  "countryCode": "IT",
+  "flag": "🇮🇹",
+  "era": "1960s",
+  "yearStart": 1967,
+  "yearEnd": 1967,
+  "years": "1967",
+  "built": 10,
+  "builtLabel": "10 exemplaires (commande NART · Luigi Chinetti)",
+  "engine": "V12 3,3 L double ACT",
+  "power": "≈ 300 ch",
+  "topSpeed": "≈ 270 km/h",
+  "transmission": "Manuelle 5 rapports",
+  "drivetrain": "Transaxle, propulsion",
+  "value": "27,5 M$ (2013)",
+  "valueUSDM": 27.5,
+  "rarity": 96,
+  "rarityLabel": "10 exemplaires",
+  "status": "existe",
+  "people": [
+    "Steve McQueen",
+    "Luigi Chinetti"
+  ],
+  "storyType": "célébrité",
+  "tags": [
+    "NART",
+    "décapotable la plus convoitée",
+    "McQueen"
+  ],
+  "featured": true,
+  "accent": "oxblood",
+  "tagline": "La décapotable que dix hommes seulement ont pu posséder",
+  "pullQuote": "Dix carrosseries ouvertes au ciel, un V12 qui chante en italien, et le visage de Steve McQueen brûlé par le soleil de Californie.",
+  "story": "Imaginez la Côte d'Azur au crépuscule, le bitume encore tiède, et ce souffle rauque qui monte de la route avant même qu'on aperçoive la voiture. Quand elle surgit enfin, capote rabattue, la lumière glisse sur sa hanche comme sur une épaule nue. C'est une Ferrari, mais une Ferrari qu'on ne croisera jamais deux fois dans une vie : la 275 GTB/4 NART Spider, dix exemplaires arrachés à l'usine, pas un de plus.\n\nL'histoire commence à New York, dans l'imagination d'un homme têtu. Luigi Chinetti, l'importateur américain de Ferrari et fondateur de l'écurie NART, supplie Maranello de décapiter le coupé 275 GTB/4 pour séduire ses riches clients. Enzo Ferrari, méfiant, n'en accordera que dix. Sous le long capot bat le cœur de la maison : un V12 de 3,3 litres à double arbre à cames en tête, près de 300 chevaux qui s'étirent jusqu'à frôler les 270 km/h. Mais la NART Spider ne se réduit pas à ses chiffres ; elle est la rareté faite chair, le luxe de l'inutile poussé à son sommet.\n\nPuis vient le visage qui scellera la légende. Steve McQueen, l'homme le plus froidement désirable d'Hollywood, en commande une, et la conduit comme on porte un défi. La voiture et l'acteur deviennent le même mythe : indomptables, solaires, intouchables.\n\nEn 2013, l'une d'elles traverse la salle des enchères et tombe sous le marteau à 27,5 millions de dollars. La foule retient son souffle. « Ce n'est plus une automobile, murmure-t-on, c'est une relique. » Dix carrosseries pour l'éternité, et le frisson, lui, ne s'est jamais éteint.",
+  "facts": [
+    { "year": "1967", "label": "Chinetti obtient dix Spider de Maranello" },
+    { "year": "1967", "label": "Le V12 3,3 L atteint 300 ch" },
+    { "year": "1967", "label": "Steve McQueen acquiert son exemplaire" },
+    { "year": "2013", "label": "Vente record à 27,5 M$" }
+  ]
+}

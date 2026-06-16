@@ -1,0 +1,43 @@
+{
+  "slug": "ferrari-275-gtb4",
+  "name": "Ferrari 275 GTB/4",
+  "shortName": "275 GTB/4",
+  "maker": "Ferrari",
+  "country": "Italie",
+  "countryCode": "IT",
+  "flag": "🇮🇹",
+  "era": "1960s",
+  "yearStart": 1966,
+  "yearEnd": 1968,
+  "years": "1966–1968",
+  "built": 330,
+  "builtLabel": "≈ 330 exemplaires",
+  "engine": "V12 3,3 L double ACT",
+  "power": "≈ 300 ch",
+  "topSpeed": "≈ 270 km/h",
+  "transmission": "Manuelle 5 rapports",
+  "drivetrain": "Transaxle, propulsion",
+  "value": "≈ 3 M$",
+  "valueUSDM": 3.5,
+  "rarity": 78,
+  "rarityLabel": "≈ 330 exemplaires",
+  "status": "existe",
+  "people": [],
+  "storyType": "design",
+  "tags": [
+    "double arbre à cames",
+    "transaxle",
+    "gran turismo"
+  ],
+  "featured": false,
+  "accent": "oxblood",
+  "tagline": "La berlinette qui a appris au V12 à chanter deux fois plus haut",
+  "pullQuote": "Quatre arbres à cames, douze cylindres et une carrosserie taillée comme un coup de couteau : c'est ainsi qu'on dessine le désir à Maranello.",
+  "story": "Il y a cette photo, quelque part dans les archives de Pininfarina : une carrosserie nue, encore couleur d'aluminium brut, posée sur des tréteaux dans un atelier de Grugliasco. Le museau s'étire, long, bas, presque indécent, et le toit fuit vers une queue tronquée comme si la voiture avait été dessinée par le vent lui-même. On ne sait pas encore que ce profil deviendra l'un des plus copiés du siècle. On sait seulement qu'il fait taire ceux qui entrent dans la pièce.\n\nSous cette robe, Maranello cachait une révolution discrète. Jusqu'alors, les V12 de route d'Enzo Ferrari se contentaient d'un seul arbre à cames par rangée de cylindres — assez pour gronder, pas assez pour hurler. La 275 GTB/4 fut la PREMIÈRE Ferrari de route à recevoir le double arbre à cames en tête, quatre au total, hérités directement de la piste. Ces 3,3 litres réveillés crachaient près de « 300 chevaux » et lançaient la berlinette vers les 270 km/h, dans un crescendo métallique que les ingénieurs eux-mêmes décrivaient comme une voix.\n\nL'autre secret se trouvait derrière le conducteur. La boîte de vitesses, désolidarisée du moteur, formait un transaxle accolé au pont arrière — un équilibre de funambule qui répartissait la masse comme on dispose les contrepoids d'une balance d'orfèvre. Conduire une 275 GTB/4, c'était sentir la voiture pivoter autour de ses propres reins.\n\nMaranello n'en construisit qu'environ 330. Trois cent trente sculptures roulantes, chacune assemblée à la main, chacune désormais traquée comme une relique. Steve McQueen en posséda une, jaune, qu'il conduisit comme on porte une arme. Aujourd'hui, quand l'une d'elles passe sous le marteau, le silence de la salle vaut tous les applaudissements : on n'achète pas une voiture, on rachète un frisson.",
+  "facts": [
+    { "year": "1966", "label": "Présentation au Salon de Paris" },
+    { "year": "1966", "label": "Première Ferrari de route à double ACT" },
+    { "year": "1968", "label": "Fin de production, ≈ 330 exemplaires" },
+    { "year": "2017", "label": "Une berlinette adjugée plusieurs millions" }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "ford-gt40",
+  "name": "Ford GT40",
+  "shortName": "Ford GT40",
+  "maker": "Ford",
+  "country": "États-Unis / Royaume-Uni",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1960s",
+  "yearStart": 1964,
+  "yearEnd": 1969,
+  "years": "1964–1969",
+  "built": 105,
+  "builtLabel": "≈ 105 exemplaires",
+  "engine": "V8 4,7 à 7,0 L",
+  "power": "≈ 485 ch",
+  "topSpeed": "≈ 320 km/h",
+  "transmission": "Manuelle 5 rapports",
+  "drivetrain": "Moteur central, propulsion",
+  "value": "≈ 7 à 11 M$",
+  "valueUSDM": 11,
+  "rarity": 82,
+  "rarityLabel": "≈ 105 exemplaires",
+  "status": "existe",
+  "people": [
+    "Henry Ford II",
+    "Ken Miles",
+    "Carroll Shelby"
+  ],
+  "storyType": "course",
+  "tags": [
+    "quatre Le Mans",
+    "Ford v Ferrari",
+    "revanche"
+  ],
+  "featured": false,
+  "accent": "racing",
+  "tagline": "La revanche américaine taillée pour humilier Ferrari",
+  "pullQuote": "On ne l'a pas dessinée pour gagner une course : on l'a forgée pour briser un homme, et l'Amérique a tenu parole quatre fois.",
+  "story": "Il est trois heures du matin sur le circuit de la Sarthe, et la pluie tombe en aiguilles dans les phares. Une silhouette basse, si basse qu'un homme debout lui dépasse le toit, fend la nuit dans un hurlement de V8 qui fait trembler les tribunes endormies. Quarante pouces du sol au sommet — quarante, « forty » — et tout est dit dans ce chiffre cousu au flanc d'une légende : la GT40 ne roule pas, elle rampe sur l'asphalte comme un fauve qui a flairé le sang.\n\nLe sang, justement, c'était celui d'une vengeance. Henry Ford II avait voulu acheter Ferrari ; Enzo l'avait éconduit avec le mépris d'un prince pour un marchand. Alors le marchand a sorti son chéquier et juré d'écraser le prince sur ses propres terres. De ce dépit est née une bête née des deux côtés de l'Atlantique : châssis anglais, fureur américaine, un V8 qui passa de 4,7 à 7,0 litres comme on aiguise une lame. Carroll Shelby fut le forgeron, Ken Miles l'âme — ce pilote rugueux qui parlait à la mécanique comme à un cheval nerveux et qui, en 1966, vit la victoire lui filer entre les doigts dans une arrivée groupée orchestrée par la direction.\n\nMais la machine, elle, n'oublia rien. Quatre fois de suite, de 1966 à 1969, elle franchit la ligne du Mans en tête, planta la bannière étoilée dans le jardin secret de l'Italie et fit de la défaite d'un homme la gloire d'une nation.\n\nÀ peine cent cinq exemplaires existent. Les croiser, c'est entendre encore, sous le silence des musées, le grondement d'une revanche qui n'en finit pas de rouler.",
+  "facts": [
+    { "year": "1963", "label": "Enzo Ferrari éconduit Henry Ford II" },
+    { "year": "1964", "label": "Naissance de la GT40 anglo-américaine" },
+    { "year": "1966", "label": "Premier triomphe au Mans, arrivée groupée" },
+    { "year": "1969", "label": "Quatrième victoire consécutive au Mans" }
+  ]
+}

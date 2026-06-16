@@ -1,0 +1,16 @@
+# Déploiement Netlify — Le Conservatoire (Next.js 16, App Router)
+# Le runtime Next.js officiel de Netlify (@netlify/plugin-nextjs) gère le SSG,
+# les routes serveur (images Open Graph) et l'optimiseur next/image.
+
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# ⚠️ Après le 1er déploiement, définir la variable d'environnement
+#    NEXT_PUBLIC_SITE_URL = "https://<ton-domaine>"  (Site settings → Environment)
+#    pour que les canoniques, le sitemap et les images Open Graph pointent au bon endroit.

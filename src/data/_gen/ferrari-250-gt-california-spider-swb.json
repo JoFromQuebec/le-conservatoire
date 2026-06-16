@@ -1,0 +1,47 @@
+{
+  "slug": "ferrari-250-gt-california-spider-swb",
+  "name": "Ferrari 250 GT California Spider SWB",
+  "shortName": "250 GT California Spider",
+  "maker": "Ferrari",
+  "country": "Italie",
+  "countryCode": "IT",
+  "flag": "🇮🇹",
+  "era": "1960s",
+  "yearStart": 1960,
+  "yearEnd": 1963,
+  "years": "1960–1963",
+  "built": 56,
+  "builtLabel": "≈ 56 (LWB + SWB)",
+  "carrossier": "Scaglietti",
+  "engine": "V12 3,0 L",
+  "power": "≈ 280 ch",
+  "topSpeed": "≈ 260 km/h",
+  "transmission": "Manuelle 4 rapports",
+  "drivetrain": "Propulsion",
+  "value": "≈ 18 M$ (2016)",
+  "valueUSDM": 18,
+  "rarity": 83,
+  "rarityLabel": "≈ 56 exemplaires",
+  "status": "existe",
+  "people": [
+    "Ferris Bueller"
+  ],
+  "storyType": "cinéma",
+  "tags": [
+    "décapotable",
+    "Ferris Bueller",
+    "la plus désirable"
+  ],
+  "featured": false,
+  "accent": "oxblood",
+  "tagline": "La décapotable la plus désirée de la Création",
+  "pullQuote": "Cinquante-six fois seulement, Maranello a osé décapsuler le ciel sur un V12 ; le reste du monde n'a eu droit qu'au rêve.",
+  "story": "Il y a une scène que tout le monde connaît sans l'avoir vécue : un garage de banlieue, une housse qu'on soulève, et soudain l'oxblood profond d'une carrosserie qui semble respirer. Dans « La Folle Journée de Ferris Bueller », le jeune Ferris contemple la California Spider de son meilleur ami comme on contemple une chose interdite. « Elle est si belle », murmure-t-il, et le film entier ne fait que lui donner raison. La voiture n'y joue pas un rôle — elle EST le désir fait tôle.\n\nPour comprendre ce vertige, il faut remonter à la fin des années 1950, quand l'importateur Luigi Chinetti supplie Enzo Ferrari de bâtir une décapotable pour le soleil californien. Scaglietti taille alors une robe d'une sensualité presque indécente, tendue sur un châssis raccourci — le fameux « passo corto » — qui rend la SWB plus nerveuse, plus féline encore. Sous le long capot rugit le V12 3,0 litres de Colombo, près de 280 chevaux capables de lancer la bête vers 260 km/h, cheveux au vent.\n\nMais le vrai secret, c'est l'arithmétique. À peine cinquante-six exemplaires environ, toutes empattements confondus, ont quitté l'atelier de Modène. Chacun est un acte de foi, façonné au marteau et au regard. La rareté n'a pas été décrétée : elle a été vécue, une carrosserie après l'autre, jusqu'à ce qu'il ne reste plus qu'une poignée de survivantes dispersées sur la planète.\n\nEn 2016, l'inévitable s'est produit : une California Spider a franchi la barre des 18 millions de dollars sous le marteau. Le monde a appelé cela un record. Maranello, lui, n'a fait que sourire : on ne met pas de prix sur le « si belle » qu'un adolescent de cinéma a chuchoté pour l'éternité.",
+  "facts": [
+    { "year": "1957", "label": "Chinetti rêve une spider californienne" },
+    { "year": "1960", "label": "Naissance de la version SWB, châssis court" },
+    { "year": "1963", "label": "Fin de production, ≈ 56 exemplaires" },
+    { "year": "1986", "label": "Vedette de « Ferris Bueller »" },
+    { "year": "2016", "label": "Vente record autour de 18 M$" }
+  ]
+}

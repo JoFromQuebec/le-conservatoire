@@ -1,0 +1,48 @@
+{
+  "slug": "la-voiture-noire",
+  "name": "Bugatti Type 57SC Atlantic « La Voiture Noire »",
+  "shortName": "La Voiture Noire",
+  "maker": "Bugatti",
+  "country": "France",
+  "countryCode": "FR",
+  "flag": "🇫🇷",
+  "era": "1930s",
+  "yearStart": 1937,
+  "yearEnd": 1937,
+  "years": "1937",
+  "built": 1,
+  "builtLabel": "Pièce unique · châssis 57453",
+  "designer": "Jean Bugatti",
+  "carrossier": "Bugatti",
+  "engine": "8 cyl. en ligne 3,3 L à compresseur",
+  "power": "≈ 200 ch",
+  "topSpeed": "≈ 200 km/h",
+  "transmission": "Manuelle 4 rapports",
+  "drivetrain": "Propulsion",
+  "value": "Estimée à plus de 100 M$ si elle réapparaissait",
+  "valueUSDM": 100,
+  "rarity": 100,
+  "rarityLabel": "Pièce unique disparue",
+  "status": "disparue",
+  "people": [
+    "Jean Bugatti"
+  ],
+  "storyType": "mystère",
+  "tags": [
+    "disparue",
+    "Seconde Guerre mondiale",
+    "Saint-Graal"
+  ],
+  "featured": true,
+  "accent": "steel",
+  "tagline": "Le fantôme noir que la guerre a fait disparaître",
+  "pullQuote": "Quelque part dort peut-être encore la plus belle voiture jamais conçue, et personne sur terre ne sait où.",
+  "story": "Imaginez la lumière d'un atelier d'Alsace, en 1937, glissant sur une carrosserie si noire qu'elle semble boire le jour. Une arête dorsale court du capot au coffre, soudée à la main comme la couture d'un costume de haute taille. Jean Bugatti, le fils prodige, marche autour de sa créature. Cette Type 57SC Atlantic-là, le châssis 57453, il ne la vend pas : il la garde pour lui. C'est sa voiture personnelle, sa signature, son orgueil tenu en laisse.\n\nSous le capot, un huit-cylindres en ligne de 3,3 litres gavé par un compresseur arrache près de 200 chevaux à l'air froid des Vosges. Deux cents kilomètres-heure, à une époque où la route est encore un pari. Mais les chiffres ne disent rien du frisson. L'Atlantic n'est pas une machine : c'est une promesse murmurée, une carrosserie pensée comme une aile, une bête de salon capable de mordre l'horizon. On en construira une poignée. Celle de Jean, on n'en fera jamais d'autre.\n\nPuis la guerre tombe sur l'Europe comme un volet qu'on ferme. L'usine de Molsheim doit se vider, vite, avant l'occupant. On évacue les trésors, on cache, on disperse. La Voiture Noire prend la route une dernière fois, ou peut-être un wagon, ou peut-être rien : nul ne le sait. À partir de ce jour, sa trace s'efface. Plus de photo, plus de châssis, plus d'ombre sur aucun mur.\n\nDepuis, elle hante les collectionneurs comme un amour jamais consommé. On l'estime à plus de cent millions si elle reparaissait. En 2019, Bugatti a baptisé une hypercar en sa mémoire, faute de pouvoir la retrouver. Le « Saint-Graal » de l'automobile dort quelque part, intact ou en cendres, et c'est ce silence-là qui donne la chair de poule.",
+  "facts": [
+    { "year": "1937", "label": "Jean Bugatti conçoit sa voiture personnelle" },
+    { "year": "1938", "label": "Châssis 57453, joyau de Molsheim" },
+    { "year": "1939", "label": "Évacuation de l'usine d'Alsace" },
+    { "year": "1940", "label": "Disparition totale, aucune trace depuis" },
+    { "year": "2019", "label": "Une hypercar baptisée en son honneur" }
+  ]
+}

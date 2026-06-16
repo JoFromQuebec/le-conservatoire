@@ -1,0 +1,47 @@
+{
+  "slug": "shelby-cobra-daytona-coupe",
+  "name": "Shelby Cobra Daytona Coupe",
+  "shortName": "Cobra Daytona Coupe",
+  "maker": "Shelby",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1960s",
+  "yearStart": 1964,
+  "yearEnd": 1965,
+  "years": "1964–1965",
+  "built": 6,
+  "builtLabel": "6 exemplaires",
+  "engine": "V8 Ford 4,7 L",
+  "power": "≈ 390 ch",
+  "topSpeed": "> 305 km/h",
+  "acceleration": "0–100 km/h en ≈ 4,4 s",
+  "transmission": "Manuelle 4 rapports",
+  "drivetrain": "Propulsion",
+  "value": "≈ 20 à 40 M$",
+  "valueUSDM": 30,
+  "rarity": 94,
+  "rarityLabel": "6 exemplaires",
+  "status": "existe",
+  "people": [
+    "Carroll Shelby"
+  ],
+  "storyType": "course",
+  "tags": [
+    "champion du monde FIA",
+    "registre historique",
+    "aérodynamique"
+  ],
+  "featured": false,
+  "accent": "racing",
+  "tagline": "L'Américaine qui a humilié Ferrari sur son propre asphalte",
+  "pullQuote": "Six coupés taillés pour une seule chose : aller chercher la couronne du monde dans la cour des dieux européens et la ramener à Los Angeles.",
+  "story": "La nuit tombe sur la Sarthe et la longue ligne droite des Hunaudières s'étire comme un ruban noir. Au loin, un grondement monte, rauque, charnu, un grondement qui n'a rien d'européen. Surgit alors une silhouette basse, le dos arqué, la queue tronquée net comme d'un coup de couteau : la Cobra Daytona déchire l'air à plus de 305 km/h, et les tribunes comprennent qu'une chose impensable est en train de naître.\n\nTout commence par une obsession. Carroll Shelby, ancien éleveur de poules devenu coureur, refuse de voir ses roadsters Cobra se faire dévorer par les Ferrari dans les lignes droites. Le roadster est brutal mais brouillon, une brique lancée contre le vent. Il faut une carrosserie. Le jeune Peter Brock dessine alors un coupé aux flancs tendus, au pavillon fuyant, à l'arrière coupé selon les lois sévères de Kamm. Sous cette robe d'aluminium battu à la main palpite le V8 Ford de 4,7 litres, près de 390 chevaux, capable d'arracher le 0–100 en à peine 4,4 secondes. Six exemplaires seulement verront le jour. Six.\n\nEn 1965, l'impensable se confirme. Shelby American devient le premier constructeur américain sacré champion du monde FIA des grands tourismes, terrassant Ferrari sur le terrain même de sa légende. L'Italie ne s'en remettra pas tout de suite.\n\nL'un de ces coupés, le châssis CSX2287, deviendra plus tard la toute première automobile inscrite au National Historic Vehicle Register, sacrée patrimoine vivant d'une nation. Aujourd'hui, ces survivantes valent de 20 à 40 millions. Mais leur véritable prix se mesure ailleurs : dans le souvenir de cette nuit où une fille de Los Angeles est venue, dans le rugissement, voler la couronne aux dieux du Vieux Continent."
+,
+  "facts": [
+    { "year": "1964", "label": "Peter Brock dessine le coupé Kamm" },
+    { "year": "1964", "label": "Premières victoires face aux Ferrari" },
+    { "year": "1965", "label": "Premier titre mondial FIA américain" },
+    { "year": "2014", "label": "CSX2287 entre au registre historique" }
+  ]
+}

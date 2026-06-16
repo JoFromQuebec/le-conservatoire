@@ -1,0 +1,47 @@
+{
+  "slug": "mercedes-300slr-uhlenhaut-coupe",
+  "name": "Mercedes-Benz 300 SLR « Uhlenhaut Coupé »",
+  "shortName": "Uhlenhaut Coupé",
+  "maker": "Mercedes-Benz",
+  "country": "Allemagne",
+  "countryCode": "DE",
+  "flag": "🇩🇪",
+  "era": "1950s",
+  "yearStart": 1955,
+  "yearEnd": 1955,
+  "years": "1955",
+  "built": 2,
+  "builtLabel": "2 exemplaires",
+  "designer": "Rudolf Uhlenhaut",
+  "engine": "8 cyl. en ligne 3,0 L (dérivé F1 W196)",
+  "power": "≈ 310 ch",
+  "topSpeed": "≈ 290 km/h",
+  "transmission": "Manuelle 5 rapports",
+  "drivetrain": "Propulsion",
+  "value": "143 M$ (135 M€, 2022) — la plus chère du monde",
+  "valueUSDM": 143,
+  "rarity": 100,
+  "rarityLabel": "2 exemplaires",
+  "status": "existe",
+  "people": [
+    "Rudolf Uhlenhaut"
+  ],
+  "storyType": "design",
+  "tags": [
+    "record du monde",
+    "portes papillon",
+    "jamais engagée en course"
+  ],
+  "featured": true,
+  "accent": "steel",
+  "tagline": "La voiture de course qui n'a jamais couru",
+  "pullQuote": "Deux coupés d'argent, taillés pour la piste et condamnés à ne jamais y poser une roue : la plus belle frustration de l'histoire automobile.",
+  "story": "Stuttgart, été 1955. Dans un atelier où l'on ne parle qu'à voix basse, deux carrosseries d'aluminium poli attendent, leurs flancs lisses comme la peau d'un fauve au repos. On soulève une portière : elle se déploie vers le ciel, papillon d'acier, et dévoile un habitacle conçu non pour le confort mais pour la guerre. Sous le capot bat un huit-cylindres en ligne de trois litres, descendu tout droit de la monoplace de Grand Prix W196, capable de pousser l'engin à près de 290 km/h. À l'époque, rien ne roule plus vite sur la route.\n\nL'homme derrière ce miracle s'appelle Rudolf Uhlenhaut, ingénieur en chef du département course, pilote secret assez doué pour égaler ses propres champions. Il rêve d'un coupé fermé qui dominerait les routes du monde. Mais le destin a déjà tranché. En juin 1955, la catastrophe du Mans emporte plus de quatre-vingts spectateurs, et Mercedes-Benz, frappée au cœur, se retire de la compétition à la fin de la saison.\n\nLes deux coupés ne verront jamais une grille de départ. Trop beaux, trop rapides, nés trop tard. Uhlenhaut, dit-on, en gardera un comme voiture de fonction, traversant l'Allemagne à des allures que nul agent n'osait verbaliser. On les surnommera de son nom : « Uhlenhaut Coupé », signature d'un homme et d'une ambition foudroyée.\n\nIl aura fallu attendre mai 2022 pour que le monde mesure ce qu'il avait perdu. Lors d'une vente privée à huis clos, l'un des deux exemplaires change de mains pour 135 millions d'euros, environ 143 millions de dollars. La voiture la plus chère jamais vendue. Une légende qui n'a jamais franchi une ligne d'arrivée, et qui, pour cela même, ne sera jamais rattrapée.",
+  "facts": [
+    { "year": "1955", "label": "Construction de deux coupés" },
+    { "year": "1955", "label": "Moteur F1 W196, près de 290 km/h" },
+    { "year": "1955", "label": "Le Mans : Mercedes quitte la course" },
+    { "year": "1955", "label": "Jamais engagés, gardés par Uhlenhaut" },
+    { "year": "2022", "label": "Vendu 143 M$, record mondial absolu" }
+  ]
+}

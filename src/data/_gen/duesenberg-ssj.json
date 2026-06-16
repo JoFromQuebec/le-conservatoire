@@ -1,0 +1,46 @@
+{
+  "slug": "duesenberg-ssj",
+  "name": "Duesenberg SSJ",
+  "shortName": "Duesenberg SSJ",
+  "maker": "Duesenberg",
+  "country": "États-Unis",
+  "countryCode": "US",
+  "flag": "🇺🇸",
+  "era": "1930s",
+  "yearStart": 1935,
+  "yearEnd": 1935,
+  "years": "1935",
+  "built": 2,
+  "builtLabel": "2 exemplaires (Gary Cooper & Clark Gable)",
+  "engine": "8 cyl. en ligne 6,9 L à compresseur",
+  "power": "≈ 400 ch",
+  "topSpeed": "≈ 225 km/h",
+  "transmission": "Manuelle 3 rapports",
+  "drivetrain": "Propulsion",
+  "value": "22 M$ (2018)",
+  "valueUSDM": 22,
+  "rarity": 95,
+  "rarityLabel": "2 exemplaires",
+  "status": "existe",
+  "people": [
+    "Gary Cooper",
+    "Clark Gable"
+  ],
+  "storyType": "célébrité",
+  "tags": [
+    "Hollywood",
+    "châssis court",
+    "record d’avant-guerre"
+  ],
+  "featured": true,
+  "accent": "ocre",
+  "tagline": "La bête de Hollywood que seules deux idoles ont domptée",
+  "pullQuote": "Pendant que l’Amérique comptait ses sous, deux rois de l’écran lançaient quatre cents chevaux sur les collines, juste parce qu’ils le pouvaient.",
+  "story": "Boulevard de Mulholland, à la tombée du jour. Le ciel de Californie vire au cuivre, exactement la teinte que prend le long capot quand le compresseur se met à hurler. Au volant, Gary Cooper roule sans destination, parce qu’une SSJ ne se conduit pas pour aller quelque part : elle se conduit pour rappeler au monde qu’on existe. Derrière lui, quelque part dans la nuit, Clark Gable possède la seule autre du genre. Ils ne sont que deux. Et ils le savent.\n\nNous sommes en 1935, et l’Amérique se relève à peine de la Grande Dépression. Pendant que la nation rationne, Duesenberg taille pour ses deux clients les plus flamboyants un châssis raccourci, nerveux, presque insolent. Sous l’interminable capot, un huit-cylindres en ligne de 6,9 litres gavé par un compresseur centrifuge crache près de quatre cents chevaux — un chiffre obscène pour l’époque, capable de propulser cette sculpture roulante vers les 225 km/h. « Il roule comme une Duesenberg » devient l’expression qui dit, en une phrase, que rien d’autre n’arrive à la cheville.\n\nMais la SSJ n’est pas qu’une machine. C’est l’apogée d’un luxe hollywoodien qui se croyait éternel, le moment précis où l’ingénierie américaine et le glamour du cinéma muet-devenu-parlant fusionnent en un seul objet de désir. Deux exemplaires, deux légendes au volant, aucune erreur possible sur l’identité du conducteur.\n\nLe destin a tenu parole. En 2018, l’une d’elles franchit la barre des 22 millions de dollars — record absolu pour une automobile américaine, record pour une voiture d’avant-guerre. Quatre-vingts ans plus tard, le cuivre du couchant brille encore sur ce capot, et l’on jurerait entendre, au loin, le compresseur qui réclame la route.",
+  "facts": [
+    { "year": "1935", "label": "Deux SSJ taillées sur mesure" },
+    { "year": "1935", "label": "Livrées à Cooper et Gable" },
+    { "year": "1937", "label": "Légende du record d’avant-guerre" },
+    { "year": "2018", "label": "Vendue 22 M$, record américain" }
+  ]
+}

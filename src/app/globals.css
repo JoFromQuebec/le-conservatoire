@@ -1,26 +1,271 @@
 @import "tailwindcss";
 
+/* ============================================================
+   LE CONSERVATOIRE — Design tokens
+   Direction : « Vintage rétro authentique » — garage-atelier de
+   prestige des années 30–60, cuir patiné, laiton, papier d'époque.
+   ============================================================ */
+
+@theme {
+  /* — Palette signature — */
+  --color-ink: #16130f; /* encre / charbon (fond sombre) */
+  --color-ink-800: #1d1812;
+  --color-ink-700: #241e16;
+  --color-ink-600: #2e261b;
+  --color-cream: #f2e8d5; /* crème parchemin */
+  --color-cream-soft: #e7dabf;
+  --color-sepia: #6b5638; /* sépia tabac (texte secondaire) */
+  --color-sepia-light: #8a734f;
+  --color-ocre: #c8962a; /* ocre / moutarde patinée (accent chaud) */
+  --color-brass: #b08d57; /* or laiton (filets métalliques) */
+  --color-brass-bright: #d8b878;
+  --color-oxblood: #5c1a1b; /* bordeaux profond (accent dramatique) */
+  --color-oxblood-bright: #8a2c2d;
+  --color-racing: #1b3a2f; /* British Racing Green */
+  --color-racing-bright: #2f5e4c;
+  --color-steel: #22323c; /* bleu nuit acier */
+  --color-steel-bright: #3a5563;
+
+  /* — Typographie (variables injectées par next/font dans layout.tsx) — */
+  --font-display: var(--font-bodoni), "Bodoni Moda", "Didot", "Playfair Display", Georgia, serif;
+  --font-accent: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-condensed: var(--font-oswald), "Oswald", "Arial Narrow", sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+  --font-serif: var(--font-lora), "Lora", Georgia, serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+
+  /* — Easings cinématiques — */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-inout: cubic-bezier(0.83, 0, 0.17, 1);
+
+  /* — Ombres chaudes — */
+  --shadow-plate: 0 2px 0 rgba(0, 0, 0, 0.25), 0 24px 60px -24px rgba(0, 0, 0, 0.7);
+  --shadow-glow: 0 0 60px -10px rgba(200, 150, 42, 0.35);
+
+  --animate-marquee: marquee 40s linear infinite;
+}
+
+/* ============================================================
+   Thème : sombre chaud par défaut + variante claire « papier »
+   ============================================================ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: var(--color-ink);
+  --bg-elevated: var(--color-ink-700);
+  --fg: var(--color-cream);
+  --fg-muted: #b9a886;
+  --fg-faint: #9a8a64; /* AA sur ink (~5.5:1) — sert à de vrais libellés */
+  --line: rgba(176, 141, 87, 0.28);
+  --line-strong: rgba(176, 141, 87, 0.55);
+  --accent: var(--color-ocre);
+  --selection-bg: rgba(200, 150, 42, 0.3);
+  color-scheme: dark;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.theme-paper {
+  --bg: var(--color-cream);
+  --bg-elevated: #ece0c8;
+  --fg: var(--color-ink);
+  --fg-muted: var(--color-sepia);
+  --fg-faint: #74603a; /* AA sur cream (~5.2:1) */
+  --line: rgba(107, 86, 56, 0.28);
+  --line-strong: rgba(107, 86, 56, 0.5);
+  --accent: var(--color-oxblood);
+  --selection-bg: rgba(92, 26, 27, 0.18);
+  color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ============================================================
+   Base
+   ============================================================ */
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: auto; /* géré par Lenis */
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-serif);
+    font-feature-settings: "kern", "liga", "onum", "pnum";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+    transition: background-color 0.9s var(--ease-inout), color 0.9s var(--ease-inout);
+  }
+
+  ::selection {
+    background: var(--selection-bg);
+    color: var(--fg);
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-ink-800);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(var(--color-brass), var(--color-sepia));
+    border: 2px solid var(--color-ink-800);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ocre);
+    outline-offset: 3px;
+    border-radius: 1px;
+  }
+
+  /* Curseur custom : on masque le natif uniquement quand le JS l'a activé */
+  html.cursor-custom,
+  html.cursor-custom a,
+  html.cursor-custom button,
+  html.cursor-custom [data-cursor] {
+    cursor: none;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ============================================================
+   Composants & utilitaires maison (priorité < utilitaires Tailwind)
+   ============================================================ */
+@layer components {
+  /* Label de catalogue : condensé, majuscules espacées (plaque d'expo) */
+  .label {
+    font-family: var(--font-condensed);
+    text-transform: uppercase;
+    letter-spacing: 0.32em;
+    font-weight: 500;
+    font-size: 0.72rem;
+    color: var(--fg-muted);
+  }
+
+  /* Grands chiffres éditoriaux décoratifs */
+  .numeral {
+    font-family: var(--font-display);
+    font-feature-settings: "onum" 0, "lnum" 1;
+    line-height: 0.8;
+  }
+
+  /* Grain argentique global (overlay fixe, par-dessus tout) */
+  .grain-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    pointer-events: none;
+    opacity: 0.045;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Vignettage sur sections sombres */
+  .vignette::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(0, 0, 0, 0.55) 100%);
+  }
+
+  /* Texture papier discrète (couleur fournie par bg-cream) */
+  .paper {
+    background-image:
+      radial-gradient(rgba(107, 86, 56, 0.06) 1px, transparent 1px),
+      radial-gradient(rgba(107, 86, 56, 0.04) 1px, transparent 1px);
+    background-size: 28px 28px, 28px 28px;
+    background-position: 0 0, 14px 14px;
+  }
+
+  /* Filet fin laiton (hairline rule) */
+  .hairline {
+    height: 1px;
+    width: 100%;
+    border: 0;
+    background: linear-gradient(90deg, transparent, var(--line-strong) 18%, var(--line-strong) 82%, transparent);
+  }
+  .hairline-double {
+    height: 4px;
+    border-top: 1px solid var(--line-strong);
+    border-bottom: 1px solid var(--line-strong);
+  }
+
+  /* Motif guilloché très discret (tableau de bord) */
+  .guilloche {
+    background-image:
+      repeating-radial-gradient(circle at 50% 50%, transparent 0, transparent 14px, rgba(176, 141, 87, 0.05) 15px),
+      repeating-linear-gradient(45deg, transparent 0, transparent 9px, rgba(176, 141, 87, 0.035) 10px);
+  }
+
+  .glow-brass {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Plaque de musée (laiton) */
+  .plate-brass {
+    background: linear-gradient(155deg, #c9a86b, #9c7b48 45%, #b08d57 100%);
+    color: var(--color-ink);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), inset 0 -2px 4px rgba(0, 0, 0, 0.25);
+  }
+
+  /* Lien souligné animé */
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.5s var(--ease-expo);
+  }
+  .link-underline:hover {
+    background-size: 100% 1px;
+  }
+
+  .animate-shimmer {
+    background-size: 200% 100%;
+    animation: shimmer 3.5s ease-in-out infinite;
+  }
+  .animate-pulse-soft {
+    animation: pulse-soft 2.4s var(--ease-inout) infinite;
+  }
+  .animate-spin-slow {
+    animation: spin-slow 22s linear infinite;
+  }
+}
+
+/* ============================================================
+   Keyframes
+   ============================================================ */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   Accessibilité — prefers-reduced-motion
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .grain-overlay {
+    display: none;
+  }
 }

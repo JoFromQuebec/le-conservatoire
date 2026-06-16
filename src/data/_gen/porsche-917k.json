@@ -1,0 +1,46 @@
+{
+  "slug": "porsche-917k",
+  "name": "Porsche 917K",
+  "shortName": "Porsche 917K",
+  "maker": "Porsche",
+  "country": "Allemagne",
+  "countryCode": "DE",
+  "flag": "🇩🇪",
+  "era": "1960s",
+  "yearStart": 1969,
+  "yearEnd": 1971,
+  "years": "1969–1971",
+  "built": null,
+  "builtLabel": "Série de course · châssis très rares",
+  "engine": "Flat-12 4,5 à 5,0 L",
+  "power": "580+ ch",
+  "topSpeed": "≈ 360 km/h",
+  "transmission": "Manuelle 5 rapports",
+  "drivetrain": "Moteur central, propulsion",
+  "value": "≈ 14 M$+ (2017)",
+  "valueUSDM": 14,
+  "rarity": 89,
+  "rarityLabel": "Châssis de course rarissimes",
+  "status": "existe",
+  "people": [
+    "Steve McQueen"
+  ],
+  "storyType": "course",
+  "tags": [
+    "première victoire au Mans",
+    "Le Mans (film)",
+    "580 ch"
+  ],
+  "featured": false,
+  "accent": "racing",
+  "tagline": "La bête à douze cylindres qui dompta enfin le Mans",
+  "pullQuote": "Pendant vingt-quatre heures, le flat-12 hurla dans la nuit sarthoise jusqu'à ce que Porsche arrache, enfin, la couronne qui lui avait toujours échappé.",
+  "story": "Il est quatre heures du matin sur le circuit de la Sarthe, et la pluie zèbre les phares comme des éclats de verre. Au bout de la ligne droite des Hunaudières, une silhouette basse, presque rampante, déchire l'obscurité à trois cent soixante kilomètres-heure : la 917K, queue tronquée, ventre collé au bitume, son flat-12 hurlant une note que personne, au Mans, n'avait jamais entendue. C'est le cri d'une maison qui, depuis vingt ans, frôlait la gloire sans jamais la saisir.\n\nPorsche avait conçu un monstre. Douze cylindres à plat, quatre virgule cinq puis cinq litres de cylindrée, plus de cinq cent quatre-vingts chevaux logés dans une carrosserie d'à peine huit cents kilos. La première 917 « longue » s'était révélée diabolique, instable, presque suicidaire à pleine vitesse. C'est en raccourcissant et en relevant sa queue — le fameux « K » pour Kurzheck — qu'on apprivoisa la bête, transformant un cauchemar aérodynamique en arme de précision. Chaque châssis fut fabriqué à la main, en si petit nombre que les voir réunis tient aujourd'hui du miracle.\n\nEn juin 1970, Hans Herrmann et Richard Attwood franchirent la ligne d'arrivée sous une pluie battante. Première victoire absolue de Porsche aux 24 Heures du Mans. La maison de Stuttgart venait d'entrer dans la légende par la grande porte, au volant d'une voiture bleu et blanc Gulf que le monde entier allait bientôt connaître.\n\nCar Steve McQueen, fiévreux d'asphalte et d'authenticité, immortalisa la 917K dans son film « Le Mans ». Sur l'écran, elle cessa d'être une machine pour devenir un fantasme. Cinquante ans plus tard, l'un de ces châssis s'échangeait contre plus de quatorze millions de dollars : le prix d'une chair de poule devenue éternelle.",
+  "facts": [
+    { "year": "1969", "label": "Naissance de la 917 de course" },
+    { "year": "1969", "label": "La version « K » apprivoise la bête" },
+    { "year": "1970", "label": "Première victoire absolue au Mans" },
+    { "year": "1971", "label": "Immortalisée par le film de McQueen" },
+    { "year": "2017", "label": "Record à plus de 14 M$" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "ferrari-250-gto",
+  "name": "Ferrari 250 GTO",
+  "shortName": "250 GTO",
+  "maker": "Ferrari",
+  "country": "Italie",
+  "countryCode": "IT",
+  "flag": "🇮🇹",
+  "era": "1960s",
+  "yearStart": 1962,
+  "yearEnd": 1964,
+  "years": "1962–1964",
+  "built": 36,
+  "builtLabel": "36 exemplaires",
+  "engine": "V12 3,0 L Tipo 168",
+  "power": "≈ 300 ch",
+  "topSpeed": "≈ 280 km/h",
+  "transmission": "Manuelle 5 rapports",
+  "drivetrain": "Propulsion",
+  "value": "Jusqu’à ≈ 70 M$ (privé) · 51,7 M$ aux enchères",
+  "valueUSDM": 70,
+  "rarity": 98,
+  "rarityLabel": "36 exemplaires",
+  "status": "existe",
+  "people": [],
+  "storyType": "course",
+  "tags": [
+    "Saint-Graal",
+    "la plus chère",
+    "FIA GT"
+  ],
+  "featured": true,
+  "accent": "oxblood",
+  "tagline": "Le Saint-Graal rouge sang que personne ne possède vraiment",
+  "pullQuote": "Trente-six fois la perfection a quitté Maranello, et depuis, le monde entier retient son souffle chaque fois que l’une d’elles passe.",
+  "story": "Il y a ce bruit, d’abord. Avant la silhouette, avant la robe rouge tendue sur les hanches comme une peau, il y a le V12 qui s’éveille — un cri métallique, aigu, presque indécent, qui monte des entrailles de Maranello et vous traverse la cage thoracique. La 250 GTO ne démarre pas : elle inspire. Et quand elle s’élance, les trois litres du Tipo 168 livrent leurs trois cents chevaux dans une plainte si pure qu’on jurerait entendre chanter le métal lui-même.\n\nDe 1962 à 1964, Ferrari n’en a façonné que trente-six. Pas une de plus. Conçue pour dompter la catégorie GT de la FIA, elle était une arme déguisée en sculpture — chaque carrosserie battue à la main, chaque courbe dessinée par le vent autant que par l’orgueil. Aucune n’est tout à fait identique à sa sœur. On ne produisait pas la GTO ; on la mettait au monde, une par une, comme on confie un secret.\n\nPuis le temps a fait son œuvre, et le mythe a dévoré la machine. Ce qui fut une voiture de course est devenu le Saint-Graal absolu de la collection, l’objet que les milliardaires se murmurent à l’oreille. En 2023, un exemplaire est tombé sous le marteau pour 51,7 millions de dollars ; en privé, on parle de transactions frôlant les 70 millions. Aucune automobile de série au monde ne s’est jamais vendue aussi cher.\n\nMais l’argent n’explique rien. Devant une 250 GTO, on ne pense pas au prix. On pense qu’il existe, quelque part, trente-six fragments de perfection qui roulent encore — et qu’aucun musée, aucune voûte, aucune fortune ne pourra jamais vraiment « posséder » ce frisson-là.",
+  "facts": [
+    { "year": "1962", "label": "Naissance de la 250 GTO" },
+    { "year": "1964", "label": "Fin de production, 36 exemplaires" },
+    { "year": "2018", "label": "Record privé de 70 M$" },
+    { "year": "2023", "label": "51,7 M$ aux enchères" }
+  ]
+}

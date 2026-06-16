@@ -1,0 +1,45 @@
+{
+  "slug": "jaguar-e-type-serie-1",
+  "name": "Jaguar E-Type Série 1",
+  "shortName": "E-Type Série 1",
+  "maker": "Jaguar",
+  "country": "Royaume-Uni",
+  "countryCode": "GB",
+  "flag": "🇬🇧",
+  "era": "1960s",
+  "yearStart": 1961,
+  "yearEnd": 1968,
+  "years": "1961–1968",
+  "built": null,
+  "builtLabel": "Série 1 (1961–1968)",
+  "engine": "6 cyl. XK 3,8 / 4,2 L",
+  "power": "≈ 265 ch",
+  "topSpeed": "≈ 240 km/h",
+  "transmission": "Manuelle 4 rapports",
+  "drivetrain": "Propulsion",
+  "value": "≈ 0,5 M$",
+  "valueUSDM": 0.5,
+  "rarity": 60,
+  "rarityLabel": "Série de légende",
+  "status": "existe",
+  "people": [
+    "Enzo Ferrari"
+  ],
+  "storyType": "design",
+  "tags": [
+    "la plus belle voiture",
+    "ligne sensuelle",
+    "capot interminable"
+  ],
+  "featured": false,
+  "accent": "racing",
+  "tagline": "Le capot interminable qui a fait taire Enzo Ferrari",
+  "pullQuote": "Quand Ferrari lui-même s'incline et la baptise « la plus belle voiture jamais construite », on ne discute plus : on contemple.",
+  "story": "Genève, mars 1961. La nuit tombe sur le Salon, et dans une rue mouillée, un ingénieur attend, le moteur chaud. Jaguar n'a pas assez de voitures pour les badauds : il faudra en faire venir une autre de Coventry, à tombeau ouvert, pour que la presse cesse de la réclamer. Quand le capot s'ouvre enfin sous les néons, un silence se fait. Personne n'avait encore vu une automobile respirer comme une créature vivante.\n\nTout, chez elle, est sculpté pour la vitesse autant que pour le désir. Sous ce capot qui n'en finit plus de s'étirer dort le six-cylindres XK, d'abord 3,8 puis 4,2 litres, quelque 265 chevaux capables de pousser l'aiguille vers les 240 km/h — un chiffre qui, à l'époque, relevait presque de la fable. Mais ce ne sont pas les chiffres qui retournent les estomacs. C'est la ligne : une coque qui semble avoir été modelée par le vent lui-même, des phares lovés sous verre comme des yeux mi-clos, une courbe de hanche qui fait rougir les carrossiers italiens.\n\nCar la légende, ici, porte un nom italien. On rapporte qu'Enzo Ferrari, le Commendatore, l'homme le plus jaloux de toute l'automobile, l'aurait regardée et lâché ces mots devenus sacrés : « la plus belle voiture jamais construite ». Venant de Maranello, c'était un aveu presque douloureux, l'hommage d'un rival à une beauté venue d'ailleurs.\n\nSoixante ans plus tard, la E-Type Série 1 n'a rien perdu de son insolence. Elle ne demande pas qu'on l'admire. Elle l'exige, capot tendu vers l'horizon, comme si la route entière lui appartenait encore.",
+  "facts": [
+    { "year": "1961", "label": "Révélation triomphale au Salon de Genève" },
+    { "year": "1961", "label": "Six-cylindres XK 3,8 litres, 265 ch" },
+    { "year": "1964", "label": "Passage au moteur 4,2 litres" },
+    { "year": "1968", "label": "Fin de la Série 1, déjà légende" }
+  ]
+}

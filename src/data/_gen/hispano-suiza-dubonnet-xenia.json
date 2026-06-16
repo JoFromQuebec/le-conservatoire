@@ -1,0 +1,46 @@
+{
+  "slug": "hispano-suiza-dubonnet-xenia",
+  "name": "Hispano-Suiza H6B « Dubonnet Xenia »",
+  "shortName": "Dubonnet Xenia",
+  "maker": "Hispano-Suiza",
+  "country": "France",
+  "countryCode": "FR",
+  "flag": "🇫🇷",
+  "era": "1930s",
+  "yearStart": 1938,
+  "yearEnd": 1938,
+  "years": "1938",
+  "built": 1,
+  "builtLabel": "Pièce unique (André Dubonnet)",
+  "carrossier": "Saoutchik",
+  "engine": "6 cyl. en ligne 8,0 L",
+  "power": "≈ 160 ch",
+  "topSpeed": "≈ 160 km/h",
+  "drivetrain": "Propulsion",
+  "value": "Joyau de musée · inestimable",
+  "valueUSDM": null,
+  "rarity": 94,
+  "rarityLabel": "Pièce unique",
+  "status": "existe",
+  "people": [
+    "André Dubonnet"
+  ],
+  "storyType": "design",
+  "tags": [
+    "aérodynamique",
+    "portes coulissantes courbes",
+    "Occupation"
+  ],
+  "featured": false,
+  "accent": "oxblood",
+  "tagline": "La caresse de métal qu'un veuf a sculptée dans le deuil",
+  "pullQuote": "Ce n'est pas une voiture : c'est une lettre d'amour coulée dans l'aluminium, où chaque courbe murmure le nom d'une morte.",
+  "story": "Imaginez un homme seul devant une feuille blanche, en 1938, qui refuse de pleurer comme tout le monde. André Dubonnet ne dépose pas de fleurs sur une tombe : il commande une voiture. As de l'aviation de la Grande Guerre, héritier d'une fortune d'apéritifs, il a déjà tout perdu de ce qui comptait — son épouse, Xenia, emportée trop tôt. Alors il décide de la faire revivre en courbes, en chrome et en vent.\n\nIl confie son chagrin au carrossier le plus extravagant de Paris, Jacques Saoutchik. Ce que celui-ci enroule autour du robuste six-cylindres de huit litres tient moins de la carrosserie que de la sculpture aérodynamique. Le profil fend l'air comme une goutte de mercure ; les vitres latérales épousent la courbe du toit en un seul geste fluide. Et puis il y a ces portes — des portes coulissantes courbes, qui ne s'ouvrent pas mais glissent le long de la caisse, silencieuses, comme on referme doucement une porte de chambre sur quelqu'un qui dort. À cent soixante chevaux, elle file vers cent soixante à l'heure, mais c'est l'immobilité de sa beauté qui coupe le souffle.\n\nPuis vient l'ombre. L'Occupation tombe sur la France, et les Allemands ont l'œil sur tout ce qui brille. On cache la « Xenia ». Pendant des années, ce bijou disparaît, dissimulé, soustrait aux pillages, retenant son souffle comme une veuve sous un voile.\n\nElle survivra à la guerre, seule de son espèce, unique au monde. Aujourd'hui choyée dans les collections Mullin puis Petersen, elle veille encore, intacte. André avait juré de garder Xenia vivante. Regardez-la luire sous les projecteurs : « le veuf a gagné. »",
+  "facts": [
+    { "year": "1938", "label": "André Dubonnet commande l'unique exemplaire" },
+    { "year": "1938", "label": "Saoutchik habille la carrosserie aérodynamique" },
+    { "year": "1940", "label": "Cachée durant l'Occupation allemande" },
+    { "year": "1945", "label": "Survivante unique d'après-guerre" },
+    { "year": "2011", "label": "Joyau des collections Mullin puis Petersen" }
+  ]
+}

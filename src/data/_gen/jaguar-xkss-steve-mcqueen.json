@@ -1,0 +1,46 @@
+{
+  "slug": "jaguar-xkss-steve-mcqueen",
+  "name": "Jaguar XKSS « Green Rat » de Steve McQueen",
+  "shortName": "XKSS Green Rat",
+  "maker": "Jaguar",
+  "country": "Royaume-Uni",
+  "countryCode": "GB",
+  "flag": "🇬🇧",
+  "era": "1950s",
+  "yearStart": 1957,
+  "yearEnd": 1957,
+  "years": "1957",
+  "built": 16,
+  "builtLabel": "16 exemplaires (incendie de Browns Lane)",
+  "engine": "6 cyl. XK 3,4 L",
+  "power": "≈ 250 ch",
+  "topSpeed": "≈ 230 km/h",
+  "transmission": "Manuelle 4 rapports",
+  "drivetrain": "Propulsion",
+  "value": "≈ 17 M$",
+  "valueUSDM": 17,
+  "rarity": 92,
+  "rarityLabel": "16 exemplaires",
+  "status": "existe",
+  "people": [
+    "Steve McQueen"
+  ],
+  "storyType": "célébrité",
+  "tags": [
+    "Browns Lane",
+    "D-Type de route",
+    "McQueen"
+  ],
+  "featured": true,
+  "accent": "racing",
+  "tagline": "La bête de piste que l'incendie a rendue immortelle",
+  "pullQuote": "Il l'avait vendue, puis il s'est réveillé un matin sans elle ; alors il l'a rachetée, parce qu'on ne quitte pas un fauve qu'on a aimé.",
+  "story": "Mars 1957, Coventry. Une nuit, l'atelier de Browns Lane s'embrase. Les flammes lèchent les carrosseries alignées comme des fauves endormis, et neuf D-Type promises à une seconde vie partent en fumée dans l'odeur âcre de l'aluminium fondu. Jaguar rêvait d'en transformer vingt-cinq en machines de route ; il n'en restera que seize. Seize survivantes arrachées au brasier, et c'est exactement ce qui fera leur légende.\n\nCar la XKSS n'est rien d'autre qu'une voiture de course à peine domptée, qu'on a contrainte à porter un pare-brise et un toit comme on passe une cravate à un loup. Sous le long capot frémit le six-cylindres XK de 3,4 litres, environ 250 chevaux capables de propulser cette chose hurlante jusqu'à près de 230 km/h. Rien d'une berline polie : un D-Type qui aurait appris l'adresse de votre maison, et qui gronderait devant votre porte au petit matin.\n\nIl fallait un homme assez fou pour l'aimer. Ce fut « le roi du cool », Steve McQueen. Il baptisa la sienne « Green Rat », ce vert sombre, ce museau bas, cette manière de filer dans les canyons de Los Angeles. Il l'aima d'un amour déraisonnable, au point de commettre l'erreur de la vendre, puis de la traquer pour la racheter, incapable de vivre sans le rugissement de ce moteur dans la nuque.\n\nAujourd'hui, l'une des voitures de route les plus rares au monde dort comme une relique. Le feu a tué ses sœurs ; il a fait d'elle une icône. Et quelque part, on jurerait l'entendre encore respirer.",
+  "facts": [
+    { "year": "1957", "label": "Naissance du D-Type de route" },
+    { "year": "1957", "label": "Incendie de Browns Lane, neuf détruites" },
+    { "year": "1957", "label": "Seize survivantes seulement produites" },
+    { "year": "1958", "label": "Steve McQueen acquiert sa « Green Rat »" },
+    { "year": "1969", "label": "McQueen la rachète après l'avoir vendue" }
+  ]
+}

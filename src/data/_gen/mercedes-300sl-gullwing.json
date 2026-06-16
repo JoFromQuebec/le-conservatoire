@@ -1,0 +1,43 @@
+{
+  "slug": "mercedes-300sl-gullwing",
+  "name": "Mercedes-Benz 300 SL « Gullwing »",
+  "shortName": "300 SL Gullwing",
+  "maker": "Mercedes-Benz",
+  "country": "Allemagne",
+  "countryCode": "DE",
+  "flag": "🇩🇪",
+  "era": "1950s",
+  "yearStart": 1954,
+  "yearEnd": 1957,
+  "years": "1954–1957",
+  "built": 1400,
+  "builtLabel": "1 400 coupés",
+  "engine": "6 cyl. en ligne 3,0 L à injection directe",
+  "power": "215 ch",
+  "topSpeed": "> 250 km/h",
+  "transmission": "Manuelle 4 rapports",
+  "drivetrain": "Propulsion",
+  "value": "≈ 1,5 à 7 M$",
+  "valueUSDM": 7,
+  "rarity": 72,
+  "rarityLabel": "1 400 coupés",
+  "status": "existe",
+  "people": [],
+  "storyType": "design",
+  "tags": [
+    "portes papillon",
+    "injection directe",
+    "première mondiale"
+  ],
+  "featured": false,
+  "accent": "steel",
+  "tagline": "Quand l'acier apprit à déployer ses ailes",
+  "pullQuote": "Elle ne s'ouvrait pas comme une voiture : elle se dépliait comme un oiseau de proie qui s'apprête à fondre sur l'asphalte brûlant.",
+  "story": "New York, février 1954. Sous les lustres de l'International Motor Sports Show, une foule se presse autour d'une silhouette basse et tendue. Puis, sans prévenir, deux portes s'élèvent vers le plafond, charnières au sommet du toit, et la salle entière retient son souffle. On dirait un rapace qui ouvre les ailes. Le nom est trouvé avant même qu'on l'ait cherché : « Gullwing ». L'Amérique vient de tomber amoureuse d'une Allemande.\n\nCe geste théâtral n'était pourtant pas une coquetterie. Le châssis tubulaire, d'une finesse d'orfèvre, montait si haut sur les flancs qu'une portière ordinaire devenait impossible. Les ingénieurs de Stuttgart firent de cette contrainte un coup de génie : on entrerait par le ciel. Sous le long capot, autre prodige, un six-cylindres en ligne incliné recevait la toute première injection directe d'essence jamais montée sur une voiture de série. Là où les rivales s'étranglaient sur leurs carburateurs, la 300 SL respirait à pleins poumons : 215 chevaux, et plus de 250 km/h. En 1954, c'était la voiture de série la plus rapide du monde.\n\nMais ce qui hante encore, c'est l'objet lui-même. Mille quatre cents coupés, pas un de plus, façonnés pour une élite qui voulait la vitesse sans renoncer à la beauté. Gary Cooper en posséda une, Sophia Loren aussi ; chacune devint le prolongement charnel de son propriétaire.\n\nAujourd'hui, lorsqu'une Gullwing déploie lentement ses portes dans le silence feutré d'une vente aux enchères, et que les enchères s'envolent vers les sept millions, on comprend que Mercedes n'avait pas construit une automobile. Elle avait sculpté un battement d'ailes figé dans l'acier, et le temps n'a jamais osé le refermer.",
+  "facts": [
+    { "year": "1954", "label": "Révélation au salon de New York" },
+    { "year": "1954", "label": "Première injection directe de série" },
+    { "year": "1955", "label": "Voiture de série la plus rapide" },
+    { "year": "1957", "label": "Fin du coupé, 1 400 exemplaires" }
+  ]
+}
