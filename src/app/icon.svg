@@ -1,0 +1,45 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Le Conservatoire">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="34%" r="78%">
+      <stop offset="0%" stop-color="#241d13"/>
+      <stop offset="52%" stop-color="#16130F"/>
+      <stop offset="100%" stop-color="#0c0a07"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" stop-color="#F3E3AE"/>
+      <stop offset="34%" stop-color="#C8962A"/>
+      <stop offset="68%" stop-color="#B08D57"/>
+      <stop offset="100%" stop-color="#7c5d31"/>
+    </linearGradient>
+    <linearGradient id="goldThin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7C77A"/>
+      <stop offset="100%" stop-color="#8a6a39"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fond : encre + halo de projecteur -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- Guilloché discret -->
+  <g fill="none" stroke="#C8962A" opacity="0.06">
+    <circle cx="256" cy="252" r="78"/>
+    <circle cx="256" cy="252" r="104"/>
+    <circle cx="256" cy="252" r="130"/>
+    <circle cx="256" cy="252" r="156"/>
+  </g>
+
+  <!-- Double filet laiton (cartel de musée) -->
+  <rect x="34" y="34" width="444" height="444" rx="98" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.6"/>
+  <rect x="52" y="52" width="408" height="408" rx="82" fill="none" stroke="#C8962A" stroke-width="1.25" opacity="0.32"/>
+
+  <!-- Monogramme « C » Art Déco -->
+  <path d="M354.05 173.7 A128 128 0 1 0 354.05 338.3"
+        fill="none" stroke="url(#gold)" stroke-width="42" stroke-linecap="butt"/>
+  <!-- Terminaisons carrées Art Déco -->
+  <rect x="338" y="156" width="42" height="15" fill="url(#goldThin)"/>
+  <rect x="338" y="341" width="42" height="15" fill="url(#goldThin)"/>
+
+  <!-- Moyeu de roue (clin d'œil automobile) -->
+  <circle cx="256" cy="256" r="17" fill="none" stroke="url(#gold)" stroke-width="5"/>
+  <circle cx="256" cy="256" r="3.5" fill="#C8962A"/>
+</svg>
